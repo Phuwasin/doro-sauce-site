@@ -7,9 +7,8 @@
   How to edit:
   - Change only the text between the quotes "like this".
   - Keep the commas and brackets as they are.
-  - "en" = English, "ja" = 日本語. Change both when you change one.
-  - To add Thai later: copy the whole "en" block, rename it "th",
-    translate it, and add a TH button (see README.md).
+  - "en" = English, "ja" = 日本語, "th" = ภาษาไทย. Change all when you change one.
+  - Thai is not translated yet: every "TODO(th): ..." text still needs Thai.
 
   Anything marked TBC / 要確認 is a placeholder to confirm with Oliver Sauce.
 */
@@ -487,6 +486,240 @@ window.DORO_CONTENT = {
     footer: {
       line1: "どろソース プロトタイプ・芝浦工業大学 CEP × オリバーソース",
       line2: "学生によるプロジェクトです。オリバーソースの公式サイトではありません。写真・動画・レビュー・データはすべて仮のものです。"
+    }
+  },
+
+  /*
+    THAI (ภาษาไทย) – NOT TRANSLATED YET.
+    Every "TODO(th): ..." below shows the English text to translate.
+    Replace the whole string (including "TODO(th): ") with Thai.
+    Numbers (scores, heat, ratings) must match "en" and "ja"; do not change them here.
+  */
+  th: {
+    proto: "PROTOTYPE – not a working site / プロトタイプ（実際には使えません）",
+    langLabel: "TODO(th): Language",
+    navLabel: "TODO(th): Page sections",
+    brandSub: "TODO(th): KOBE · SINCE 1923",
+    nav: [
+      { href: "#about", label: "TODO(th): About" },
+      { href: "#doro", label: "TODO(th): Doro Sauce" },
+      { href: "#ingredients", label: "TODO(th): Ingredients" },
+      { href: "#pairing", label: "TODO(th): Food pairing" },
+      { href: "#videos", label: "TODO(th): Videos" },
+      { href: "#reviews", label: "TODO(th): Reviews" },
+      { href: "#buy", label: "TODO(th): Where to buy" }
+    ],
+    hero: {
+      eyebrow: "TODO(th): From Kobe, Japan · Oliver Sauce",
+      title: "TODO(th): Doro Sauce",
+      tagline: "TODO(th): The thick, spicy, long-aged sauce from the bottom of the tank.",
+      lead: "TODO(th): A few drops add deep umami and a gentle kick to meat, noodles, burgers and more. Here is what it is, what is in it, and how to enjoy it.",
+      ctaBuy: "TODO(th): Where to buy",
+      ctaLearn: "TODO(th): What is Doro Sauce?",
+      fact1: "TODO(th): Made in Kobe since 1923",
+      fact2: "TODO(th): Long-aged",
+      fact3: "TODO(th): Thick & spicy",
+      photo: "TODO(th): Photo: Doro Sauce bottle"
+    },
+    about: {
+      kicker: "TODO(th): オリバーソースについて",
+      title: "TODO(th): A Kobe sauce maker for over 100 years",
+      lead: "TODO(th): Oliver Sauce has made sauces in Kobe since 1923. Kobe is a port city with a long history of Western-style food, and sauce is part of everyday cooking here.",
+      timeline: [
+        { year: "1923", title: "TODO(th): Founded in Kobe", text: "TODO(th): The company starts making sauce in Kobe." },
+        { year: "1948", title: "TODO(th): Japan's first tonkatsu sauce", text: "TODO(th): Oliver Sauce creates a thick sauce for tonkatsu (breaded pork cutlet), the first of its kind in Japan." },
+        { year: "TODO(th): Year TBC", title: "TODO(th): Doro Sauce is born", text: "TODO(th): The thick layer from the bottom of the Worcestershire sauce tanks becomes a new product." },
+        { year: "TODO(th): Today", title: "TODO(th): From Kobe to the world", text: "TODO(th): A local favorite for okonomiyaki and yakisoba, now being introduced to people overseas." }
+      ],
+      photo: "TODO(th): Photo: Oliver Sauce factory in Kobe"
+    },
+    what: {
+      kicker: "TODO(th): どろソースとは？",
+      title: "TODO(th): What is Doro Sauce?",
+      nameTitle: "TODO(th): The name: “doro” means “mud”",
+      nameRomaji: "TODO(th): doro = mud",
+      steps: [
+        { n: "1", title: "TODO(th): Aged in tanks", text: "TODO(th): To make Worcestershire sauce, fruits, vegetables and spices are aged together in large tanks." },
+        { n: "2", title: "TODO(th): A thick layer sinks", text: "TODO(th): A thick, rich sediment settles at the bottom. For a long time, it was thrown away." },
+        { n: "3", title: "TODO(th): Turned into “Doro”", text: "TODO(th): Oliver Sauce made this layer into a product and named it after its mud-like look: Doro." }
+      ],
+      featuresTitle: "TODO(th): Three key features",
+      featThick: "TODO(th): Thick texture",
+      featThickText: "TODO(th): It clings to food instead of running off.",
+      featAged: "TODO(th): Long-aged",
+      featAgedText: "TODO(th): Time in the tank gives a deep, rounded flavor.",
+      featSpicy: "TODO(th): Spicy & rich umami",
+      featSpicyText: "TODO(th): A peppery kick with strong savory depth.",
+      tasteTitle: "TODO(th): Taste profile",
+      taste: [
+        { label: "TODO(th): Sweet", score: 3 },
+        { label: "TODO(th): Salty", score: 3 },
+        { label: "TODO(th): Sour", score: 2 },
+        { label: "TODO(th): Spicy", score: 4 },
+        { label: "TODO(th): Umami", score: 5 }
+      ],
+      tasteNote: "TODO(th): Placeholder values (scale 1–5). Values to be confirmed with Oliver Sauce.",
+      compareTitle: "TODO(th): If you know…, you'll like Doro Sauce",
+      draftLabel: "TODO(th): Draft",
+      ifKnow: "TODO(th): If you know",
+      ifKnowAfter: "",
+      compare: [
+        { know: "TODO(th): Worcestershire sauce", text: "TODO(th): Think of a thicker, spicier, more concentrated cousin." },
+        { know: "TODO(th): BBQ sauce", text: "TODO(th): Similar depth and fruitiness, but less sweet and more spicy." },
+        { know: "TODO(th): Steak sauce", text: "TODO(th): Tangy and savory like steak sauce, with a stronger peppery finish." },
+        { know: "TODO(th): Tonkatsu sauce", text: "TODO(th): Same family, but darker and spicier. A little goes a long way." }
+      ],
+      variantsTitle: "TODO(th): Two kinds",
+      heatLabel: "TODO(th): Heat",
+      regularName: "TODO(th): Doro Sauce (Regular)",
+      regularSub: "TODO(th): どろソース",
+      regularText: "TODO(th): The original. Spicy and rich, good for everyday cooking.",
+      regularHeat: 3,
+      regularPhoto: "TODO(th): Photo: Regular bottle",
+      spicyName: "TODO(th): Doro Sauce 5x Spicy",
+      spicySub: "TODO(th): 辛さ5倍",
+      spicyText: "TODO(th): For people who love heat. Try a small amount first.",
+      spicyHeat: 5,
+      spicyPhoto: "TODO(th): Photo: 5x Spicy bottle",
+      variantNote: "TODO(th): Heat levels are for illustration only (TBC)."
+    },
+    ingredients: {
+      kicker: "TODO(th): 原材料と安全性",
+      title: "TODO(th): Ingredients & safety",
+      lead: "TODO(th): Fruits, vegetables, spices and vinegar are aged together. Main ingredients:",
+      items: [
+        { name: "TODO(th): Tomato", note: "TODO(th): Vegetable" },
+        { name: "TODO(th): Onion", note: "TODO(th): Vegetable" },
+        { name: "TODO(th): Apple", note: "TODO(th): Fruit" },
+        { name: "TODO(th): Spices", note: "TODO(th): Heat & aroma" },
+        { name: "TODO(th): Vinegar", note: "TODO(th): Tang" }
+      ],
+      fullListNote: "TODO(th): Full ingredient list: to be confirmed with Oliver Sauce.",
+      allergenTitle: "TODO(th): Allergens & dietary info",
+      allergens: [
+        { name: "TODO(th): Wheat" },
+        { name: "TODO(th): Soy" },
+        { name: "TODO(th): Apple" },
+        { name: "TODO(th): Halal?" },
+        { name: "TODO(th): Vegetarian?" }
+      ],
+      tbc: "TODO(th): To be confirmed with Oliver Sauce",
+      labelNote: "TODO(th): Always check the package label.",
+      labelSub: "TODO(th): This page is a prototype. Allergen and dietary information here is not final.",
+      langNote: "TODO(th): Planned languages for this info: English, 日本語, ภาษาไทย (Thai, later)."
+    },
+    pairing: {
+      kicker: "TODO(th): 料理との相性",
+      title: "TODO(th): What to eat it with",
+      classicsTitle: "TODO(th): Japanese favorites",
+      classics: [
+        { name: "TODO(th): Tonkatsu", tip: "TODO(th): Pour on top" },
+        { name: "TODO(th): Okonomiyaki", tip: "TODO(th): Brush on, with mayo" },
+        { name: "TODO(th): Curry", tip: "TODO(th): One spoonful as a hidden flavor" },
+        { name: "TODO(th): BBQ / yakiniku", tip: "TODO(th): Use as a dip" },
+        { name: "TODO(th): Grilled meat", tip: "TODO(th): A finishing sauce" }
+      ],
+      worldTitle: "TODO(th): Dishes from around the world",
+      photoWord: "TODO(th): Photo:",
+      world: [
+        { name: "TODO(th): Burger", tip: "TODO(th): Mix into the patty or spread on the bun." },
+        { name: "TODO(th): Steak", tip: "TODO(th): A few drops just before eating." },
+        { name: "TODO(th): Hot dog", tip: "TODO(th): Instead of, or together with, mustard." },
+        { name: "TODO(th): Tacos", tip: "TODO(th): A dash on the meat filling." },
+        { name: "TODO(th): Grilled vegetables", tip: "TODO(th): Brush on in the last minute." },
+        { name: "TODO(th): Fried rice", tip: "TODO(th): A little at the end for deeper flavor." }
+      ],
+      recipesTitle: "TODO(th): 3-ingredient recipes",
+      sampleLabel: "TODO(th): Sample content",
+      ingredientsLabel: "TODO(th): Ingredients",
+      stepsLabel: "TODO(th): Steps",
+      recipes: [
+        {
+          title: "TODO(th): Doro fried-egg rice",
+          time: "TODO(th): 5 min",
+          ingredients: ["TODO(th): Rice (1 bowl)", "TODO(th): Egg (1)", "TODO(th): Doro Sauce (1 tsp)"],
+          steps: ["TODO(th): Fry the egg, sunny side up.", "TODO(th): Put it on hot rice.", "TODO(th): Drizzle Doro Sauce and enjoy."]
+        },
+        {
+          title: "TODO(th): Pork & cabbage stir-fry",
+          time: "TODO(th): 10 min",
+          ingredients: ["TODO(th): Sliced pork (150 g)", "TODO(th): Cabbage (1/8)", "TODO(th): Doro Sauce (1 tbsp)"],
+          steps: ["TODO(th): Stir-fry the pork until cooked.", "TODO(th): Add the cabbage and cook 2 minutes.", "TODO(th): Add Doro Sauce and mix well."]
+        },
+        {
+          title: "TODO(th): Easy sauce noodles",
+          time: "TODO(th): 12 min",
+          ingredients: ["TODO(th): Yakisoba noodles (1 pack)", "TODO(th): Frozen mixed vegetables (1 cup)", "TODO(th): Doro Sauce (1–2 tbsp)"],
+          steps: ["TODO(th): Loosen the noodles.", "TODO(th): Stir-fry them with the vegetables.", "TODO(th): Add Doro Sauce and toss."]
+        }
+      ],
+      mixTitle: "TODO(th): Mix it: Doro + another sauce",
+      ratioLabel: "TODO(th): Doro : other",
+      goodFor: "TODO(th): Good for",
+      mix: [
+        { plus: "TODO(th): Mayo", ratio: "TODO(th): 1 : 1", result: "TODO(th): Creamy & mild", use: "TODO(th): Okonomiyaki, fries, sandwiches" },
+        { plus: "TODO(th): Ketchup", ratio: "TODO(th): 1 : 2", result: "TODO(th): Sweet & tangy", use: "TODO(th): Burgers, hot dogs, omelet rice" },
+        { plus: "TODO(th): Honey", ratio: "TODO(th): 2 : 1", result: "TODO(th): Milder taste for kids", use: "TODO(th): Grilled chicken, meatballs" },
+        { plus: "TODO(th): Butter", ratio: "TODO(th): 1 tbsp + 10 g", result: "TODO(th): Rich & glossy", use: "TODO(th): Steak, sautéed mushrooms" }
+      ],
+      mixNote: "TODO(th): Sample ratios. Adjust to taste."
+    },
+    videos: {
+      kicker: "TODO(th): ショート動画",
+      title: "TODO(th): Short videos",
+      lead: "TODO(th): Quick vertical videos, made for phones.",
+      phLabel: "TODO(th): Video placeholder (9:16)",
+      items: [
+        { title: "TODO(th): How to use Doro Sauce in 30 seconds", length: "TODO(th): 0:30" },
+        { title: "TODO(th): Doro Sauce burger with 3 ingredients", length: "TODO(th): 0:45" },
+        { title: "TODO(th): Regular vs 5x Spicy: taste test", length: "TODO(th): 0:40" },
+        { title: "TODO(th): Inside the Kobe factory: tanks & aging", length: "TODO(th): 1:00" }
+      ]
+    },
+    reviews: {
+      kicker: "TODO(th): みんなの声",
+      title: "TODO(th): What people say",
+      sampleLabel: "TODO(th): Sample reviews – not real customers",
+      dishLabel: "TODO(th): Used with",
+      outOf: "TODO(th): out of 5",
+      items: [
+        { name: "Emma", country: "TODO(th): United States", code: "US", rating: 5, dish: "TODO(th): Burger", comment: "TODO(th): I mixed it with mayo for my burger. Rich, a little smoky, and not too sweet." },
+        { name: "Narin", country: "TODO(th): Thailand", code: "TH", rating: 4, dish: "TODO(th): Fried rice", comment: "TODO(th): A little on fried rice gives great depth. The 5x Spicy is perfect for me." },
+        { name: "Lukas", country: "TODO(th): Germany", code: "DE", rating: 4, dish: "TODO(th): Sausages", comment: "TODO(th): Like a thick Worcestershire with more kick. Great with bratwurst." },
+        { name: "Ana", country: "TODO(th): Brazil", code: "BR", rating: 5, dish: "TODO(th): Steak", comment: "TODO(th): Just a few drops on steak. My whole family liked it." }
+      ],
+      moreBtn: "TODO(th): See more reviews on Sekai no Hitosaji",
+      moreNote: "TODO(th): Link placeholder"
+    },
+    buy: {
+      kicker: "TODO(th): 購入方法",
+      title: "TODO(th): Where to buy",
+      shopTitle: "TODO(th): Official online shop",
+      shopText: "TODO(th): Buy directly from Oliver Sauce.",
+      shopBtn: "TODO(th): Open the official shop",
+      shippingNote: "TODO(th): Overseas shipping: to be confirmed.",
+      finderTitle: "TODO(th): Find a store near you",
+      finderLabel: "TODO(th): City or area",
+      finderPlaceholder: "TODO(th): e.g. Kobe, Osaka, Bangkok",
+      finderBtn: "TODO(th): Search",
+      finderMsg: "TODO(th): Search does not work in this prototype. Showing sample stores.",
+      sampleList: "TODO(th): Sample list",
+      stores: [
+        { name: "TODO(th): Sample Supermarket A", area: "TODO(th): Kobe, Hyogo", type: "TODO(th): Supermarket" },
+        { name: "TODO(th): Sample Gift Shop B", area: "TODO(th): Kobe, Hyogo", type: "TODO(th): Souvenir shop" },
+        { name: "TODO(th): Sample Airport Shop C", area: "TODO(th): Osaka (Kansai Airport)", type: "TODO(th): Airport shop" },
+        { name: "TODO(th): Sample Asian Grocery D", area: "TODO(th): Bangkok, Thailand", type: "TODO(th): Overseas (TBC)" }
+      ],
+      eventTitle: "TODO(th): Tasting event",
+      eventSample: "TODO(th): Sample event data",
+      eventDate: "TODO(th): Sat, 20 March 2027 · 11:00–15:00",
+      eventPlace: "TODO(th): Kobe (venue TBC)",
+      eventCall: "TODO(th): Join with your family!",
+      eventText: "TODO(th): Try Regular and 5x Spicy, plus a honey mix for kids."
+    },
+    footer: {
+      line1: "TODO(th): Doro Sauce prototype · CEP @ Shibaura Institute of Technology × Oliver Sauce",
+      line2: "TODO(th): Student project. Not the official Oliver Sauce website. All photos, videos, reviews and data are placeholders."
     }
   }
 };

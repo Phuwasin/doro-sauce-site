@@ -4,10 +4,39 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Doro Sauce – Oliver Sauce (prototype)</title>
-<meta name="robots" content="noindex">
+<!--
+  SEO / sharing tags. "noindex" stays ON on purpose: this is a student prototype,
+  not the official Oliver Sauce site, so search engines should not list it.
+  The tags below still give a proper title/description when the link is shared (LINE, Slack, X, Facebook...).
+-->
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Student prototype about Doro Sauce from Oliver Sauce (Kobe): what it is, ingredients, food pairing and where to buy. Not the official Oliver Sauce website.">
+<meta name="theme-color" content="#C8202F">
+<link rel="canonical" href="https://phuwasin.github.io/doro-sauce-site/">
+<link rel="alternate" hreflang="en" href="https://phuwasin.github.io/doro-sauce-site/">
+<link rel="alternate" hreflang="ja" href="https://phuwasin.github.io/doro-sauce-site/">
+<link rel="alternate" hreflang="th" href="https://phuwasin.github.io/doro-sauce-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Doro Sauce prototype (CEP × Oliver Sauce)">
+<meta property="og:title" content="Doro Sauce – Oliver Sauce (prototype)">
+<meta property="og:description" content="The thick, spicy, long-aged sauce from Kobe. Student prototype, not the official Oliver Sauce website.">
+<meta property="og:url" content="https://phuwasin.github.io/doro-sauce-site/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="th_TH">
+<!-- TODO: add a share image (1200×630 PNG/JPG, approved photo only) at images/og.jpg, then uncomment:
+<meta property="og:image" content="https://phuwasin.github.io/doro-sauce-site/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Doro Sauce bottle">
+<meta name="twitter:image" content="https://phuwasin.github.io/doro-sauce-site/images/og.jpg">
+-->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Doro Sauce – Oliver Sauce (prototype)">
+<meta name="twitter:description" content="The thick, spicy, long-aged sauce from Kobe. Student prototype, not the official Oliver Sauce website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@600;700;900&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;family=Noto+Serif+JP:wght@600;700;900&amp;family=Noto+Sans+Thai:wght@400;500;700&amp;display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -20,7 +49,7 @@
 
 <template id="page-template">
 <!-- PAGE:START -->
-<div class="washi" style="min-height: 100vh; color: #2B2522; font-family: 'Noto Sans JP', system-ui, sans-serif; font-size: 17px; line-height: 1.75; padding-bottom: 72px">
+<div class="washi" style="min-height: 100vh; color: #2B2522; font-family: 'Noto Sans JP', 'Noto Sans Thai', system-ui, sans-serif; font-size: 17px; line-height: 1.75; padding-bottom: 72px">
 
 <!-- ===== Header + sticky navigation ===== -->
 <header style="position: sticky; top: 0; z-index: 20; background: rgba(247,243,234,0.96); border-bottom: 1px solid #E4DACA">
@@ -35,6 +64,7 @@
     <div role="group" aria-label="{{t.langLabel}}" style="display: flex; border: 1.5px solid #5C3A24; border-radius: 999px; overflow: hidden; flex: none">
       <button type="button" onClick="{{setEn}}" aria-pressed="{{enPressed}}" style="min-height: 40px; min-width: 52px; padding: 0 14px; border: 0; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; background: {{enBg}}; color: {{enFg}}">EN</button>
       <button type="button" onClick="{{setJa}}" aria-pressed="{{jaPressed}}" style="min-height: 40px; min-width: 64px; padding: 0 14px; border: 0; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; background: {{jaBg}}; color: {{jaFg}}">日本語</button>
+      <button type="button" onClick="{{setTh}}" aria-pressed="{{thPressed}}" style="min-height: 40px; min-width: 52px; padding: 0 14px; border: 0; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; background: {{thBg}}; color: {{thFg}}">ไทย</button>
     </div>
   </div>
   <nav aria-label="{{t.navLabel}}" class="noscroll" style="max-width: 1080px; margin: 0 auto; padding: 0 12px 8px; display: flex; gap: 2px; overflow-x: auto; white-space: nowrap; scrollbar-width: none">

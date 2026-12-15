@@ -31,9 +31,13 @@
       jaFg: lang === 'ja' ? '#FFFFFF' : '#5C3A24',
       enPressed: lang === 'en' ? 'true' : 'false',
       jaPressed: lang === 'ja' ? 'true' : 'false',
+      thBg: lang === 'th' ? '#5C3A24' : 'transparent',
+      thFg: lang === 'th' ? '#FFFFFF' : '#5C3A24',
+      thPressed: lang === 'th' ? 'true' : 'false',
       searched: act.searched,
       setEn: act.setEn,
       setJa: act.setJa,
+      setTh: act.setTh,
       search: act.search
     };
   }
@@ -84,6 +88,7 @@
       searched: state.searched,
       setEn: function () { state.lang = 'en'; draw(); },
       setJa: function () { state.lang = 'ja'; draw(); },
+      setTh: function () { state.lang = 'th'; draw(); },
       search: function () { state.searched = true; draw(); }
     });
     var frag = document.createDocumentFragment();

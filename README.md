@@ -27,10 +27,17 @@ You can also double-click `index.html`; it works without a server too.
 
 In `index.html`, `{{t.hero.title}}` means "the text `hero.title` from content.js, in the chosen language".
 
-## Add Thai later
-1. In `content.js`, copy the whole `en: { ... }` block, paste it after `ja`, rename it `th:` and translate.
-2. In `index.html`, copy the `日本語` button and change it to `ไทย` with `onClick="{{setTh}}"`.
-3. In `app.js`, add `setTh: function () { state.lang = 'th'; draw(); }` next to `setJa`, and pass it through in `buildVals` (`setTh: act.setTh`).
+## Thai (ภาษาไทย)
+The ไทย button works, but the text is not translated yet.
+In `content.js`, find the `th: { ... }` block and replace every `"TODO(th): ..."` with Thai.
+Search the file for `TODO(th)` to find what is left.
+
+## Online version (GitHub Pages)
+https://phuwasin.github.io/doro-sauce-site/
+
+Every push to `main` updates it within a minute or two.
+One-time setup: GitHub repo → Settings → Pages → "Deploy from a branch" → `main` / `(root)` → Save.
+The empty `.nojekyll` file tells GitHub to serve the files as they are.
 
 ## Images and videos
 Gray dashed boxes are placeholders. Replace each with an `<img src="images/your-photo.jpg" alt="...">` when real photos are approved.
