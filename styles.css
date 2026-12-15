@@ -1,0 +1,11 @@
+/* Page basics. Most colors and sizes are written directly in index.html. */
+body{margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+.washi{background-color:#F7F3EA;background-image:radial-gradient(rgba(92,58,36,.05) 1px,transparent 1.3px),radial-gradient(rgba(92,58,36,.035) 1px,transparent 1.3px);background-size:9px 9px,15px 15px;background-position:0 0,4px 7px}
+a{color:#C8202F}a:hover{color:#8E1420}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #C8202F;outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.navlink:hover{background:#EFE5D3}
+.btn-red:hover{background:#A3121F !important;color:#FFFFFF !important}
+.btn-line:hover{background:#5C3A24 !important;color:#FFFFFF !important}
+.noscroll::-webkit-scrollbar{display:none}
