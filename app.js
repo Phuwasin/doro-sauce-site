@@ -13,6 +13,29 @@
   function buildVals(C, lang, act) {
     var t = C[lang] || C.en;
     var stars = function (n) { return '★★★★★'.slice(0, n) + '☆☆☆☆☆'.slice(0, 5 - n); };
+    // Radar chart geometry (SVG viewBox 0 0 360 300, centre 180,150, scale 0–5)
+    function radar(list) {
+      var cx = 180, cy = 150, R = 90, n = list.length, fmt = function (v) { return v.toFixed(1); };
+      var pt = function (i, v) {
+        var a = -Math.PI / 2 + i * 2 * Math.PI / n;
+        return { x: cx + Math.cos(a) * R * v / 5, y: cy + Math.sin(a) * R * v / 5 };
+      };
+      var ring = function (v) { return list.map(function (_, i) { var p = pt(i, v); return fmt(p.x) + ',' + fmt(p.y); }).join(' '); };
+      return {
+        rings: [1, 2, 3, 4, 5].map(function (v) { return { points: ring(v) }; }),
+        axes: list.map(function (x, i) {
+          var end = pt(i, 5), lab = pt(i, 6.1), dot = pt(i, x.score);
+          var dx = lab.x - cx;
+          return {
+            x2: fmt(end.x), y2: fmt(end.y), lx: fmt(lab.x), ly: fmt(lab.y - 4), vy: fmt(lab.y + 12),
+            anchor: Math.abs(dx) < 8 ? 'middle' : (dx > 0 ? 'start' : 'end'),
+            cx: fmt(dot.x), cy: fmt(dot.y), label: x.label, value: x.score
+          };
+        }),
+        shape: list.map(function (x, i) { var p = pt(i, x.score); return fmt(p.x) + ',' + fmt(p.y); }).join(' '),
+        aria: list.map(function (x) { return x.label + ' ' + x.score; }).join(', ')
+      };
+    }
     return {
       t: t,
       taste: t.what.taste.map(function (x) {
@@ -21,6 +44,7 @@
       reviews: t.reviews.items.map(function (r) {
         return Object.assign({}, r, { stars: stars(r.rating) });
       }),
+      radar: radar(t.what.taste),
       ratingPct: (t.what.rating / 5 * 100) + '%',
       ratingText: t.what.rating.toFixed(1),
       regularHeatPct: (t.what.regularHeat / 5 * 100) + '%',
