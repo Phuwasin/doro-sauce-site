@@ -58,6 +58,8 @@ window.DORO_CONTENT = {
     what: {
       kicker: "どろソースとは？",
       title: "What is Doro Sauce?",
+      officialLink: "Official Doro Sauce page (Japanese)",
+      officialUrl: "https://www.oliversauce.com/doro/",
       nameTitle: "The name: “doro” means “mud”",
       nameRomaji: "doro = mud",
       steps: [
@@ -81,7 +83,9 @@ window.DORO_CONTENT = {
         { label: "Spicy", score: 4 },
         { label: "Umami", score: 5 }
       ],
-      tasteNote: "Placeholder values (scale 1–5). Values to be confirmed with Oliver Sauce.",
+      tasteNote: "Sample values – real ratings coming from Sekai no Hitosaji reviews",
+      tasteBtn: "See real taste ratings on Sekai no Hitosaji",
+      tasteUrl: "https://www.oliversauce.com/sekai-hitosaji",
       compareTitle: "If you know…, you'll like Doro Sauce",
       draftLabel: "Draft",
       ifKnow: "If you know",
@@ -216,7 +220,7 @@ window.DORO_CONTENT = {
         { name: "Ana", country: "Brazil", code: "BR", rating: 5, dish: "Steak", comment: "Just a few drops on steak. My whole family liked it." }
       ],
       moreBtn: "See more reviews on Sekai no Hitosaji",
-      moreNote: "Link placeholder"
+      moreUrl: "https://www.oliversauce.com/sekai-hitosaji"
     },
 
     buy: {
@@ -296,6 +300,8 @@ window.DORO_CONTENT = {
     what: {
       kicker: "WHAT IS DORO SAUCE?",
       title: "どろソースとは？",
+      officialLink: "どろソース公式ページ（日本語）",
+      officialUrl: "https://www.oliversauce.com/doro/",
       nameTitle: "名前の由来：「どろ」＝泥",
       nameRomaji: "doro = mud（泥）",
       steps: [
@@ -318,7 +324,9 @@ window.DORO_CONTENT = {
         { label: "辛味", score: 4 },
         { label: "うま味", score: 5 }
       ],
-      tasteNote: "仮の数値です（1〜5）。オリバーソースに確認予定。",
+      tasteNote: "サンプルの数値です。実際の評価は「世界のひとさじ」のレビューから反映予定です。",
+      tasteBtn: "「世界のひとさじ」で実際の味の評価を見る",
+      tasteUrl: "https://www.oliversauce.com/sekai-hitosaji",
       compareTitle: "こんな味を知っているなら、どろソースもきっと好き",
       draftLabel: "草案",
       ifKnow: "",
@@ -453,7 +461,7 @@ window.DORO_CONTENT = {
         { name: "Ana", country: "ブラジル", code: "BR", rating: 5, dish: "ステーキ", comment: "ステーキに数滴だけ。家族みんなが気に入りました。" }
       ],
       moreBtn: "「世界のひとさじ」でもっと見る",
-      moreNote: "リンク準備中"
+      moreUrl: "https://www.oliversauce.com/sekai-hitosaji"
     },
 
     buy: {
@@ -536,6 +544,8 @@ window.DORO_CONTENT = {
     what: {
       kicker: "TODO(th): どろソースとは？",
       title: "TODO(th): What is Doro Sauce?",
+      officialLink: "หน้าเว็บทางการของ Doro Sauce (ภาษาญี่ปุ่น)",
+      officialUrl: "https://www.oliversauce.com/doro/",
       nameTitle: "TODO(th): The name: “doro” means “mud”",
       nameRomaji: "TODO(th): doro = mud",
       steps: [
@@ -558,7 +568,9 @@ window.DORO_CONTENT = {
         { label: "TODO(th): Spicy", score: 4 },
         { label: "TODO(th): Umami", score: 5 }
       ],
-      tasteNote: "TODO(th): Placeholder values (scale 1–5). Values to be confirmed with Oliver Sauce.",
+      tasteNote: "ค่าตัวอย่าง – คะแนนจริงจะมาจากรีวิวบน Sekai no Hitosaji",
+      tasteBtn: "ดูคะแนนรสชาติจริงบน Sekai no Hitosaji",
+      tasteUrl: "https://www.oliversauce.com/sekai-hitosaji",
       compareTitle: "TODO(th): If you know…, you'll like Doro Sauce",
       draftLabel: "TODO(th): Draft",
       ifKnow: "TODO(th): If you know",
@@ -689,7 +701,7 @@ window.DORO_CONTENT = {
         { name: "Ana", country: "TODO(th): Brazil", code: "BR", rating: 5, dish: "TODO(th): Steak", comment: "TODO(th): Just a few drops on steak. My whole family liked it." }
       ],
       moreBtn: "TODO(th): See more reviews on Sekai no Hitosaji",
-      moreNote: "TODO(th): Link placeholder"
+      moreUrl: "https://www.oliversauce.com/sekai-hitosaji"
     },
     buy: {
       kicker: "TODO(th): 購入方法",
