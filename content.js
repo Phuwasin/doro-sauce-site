@@ -79,8 +79,14 @@ window.DORO_CONTENT = {
       featAgedText: "Time in the tank gives a deep, rounded flavor.",
       featSpicy: "Spicy & rich umami",
       featSpicyText: "A peppery kick with strong savory depth.",
-      tasteTitle: "Taste profile",
-      // score: 1 to 5 (placeholder values)
+      tasteTitle: "Rating on Sekai no Hitosaji",
+      // Real data from Sekai no Hitosaji ("どろソース" listing), checked 15 Dec 2026.
+      // The site has no per-taste "spicy" score, so the overall rating is shown instead of the taste bars.
+      rating: 4.8,
+      reviewCount: 5,
+      ratingOutOf: "out of 5",
+      reviewCountLabel: "reviews",
+      // Sample taste scores (1 to 5). NOT shown on the site: no real per-taste data yet.
       taste: [
         { label: "Sweet", score: 3 },
         { label: "Salty", score: 3 },
@@ -88,7 +94,7 @@ window.DORO_CONTENT = {
         { label: "Spicy", score: 4 },
         { label: "Umami", score: 5 }
       ],
-      tasteNote: "Sample values – real ratings coming from Sekai no Hitosaji reviews",
+      tasteNote: "Based on Sekai no Hitosaji reviews (as of Dec 2026)",
       tasteBtn: "See real taste ratings on Sekai no Hitosaji",
       tasteUrl: "https://www.oliversauce.com/sekai-hitosaji",
       compareTitle: "If you know…, you'll like Doro Sauce",
@@ -321,7 +327,13 @@ window.DORO_CONTENT = {
       featAgedText: "タンクでじっくり熟成し、深くまろやかな味に。",
       featSpicy: "スパイシーで濃いうま味",
       featSpicyText: "ピリッとした辛さと、しっかりしたうま味。",
-      tasteTitle: "味のバランス",
+      tasteTitle: "「世界のひとさじ」での評価",
+      // Real data from Sekai no Hitosaji ("どろソース" listing), checked 15 Dec 2026.
+      // The site has no per-taste "spicy" score, so the overall rating is shown instead of the taste bars.
+      rating: 4.8,
+      reviewCount: 5,
+      ratingOutOf: "／5",
+      reviewCountLabel: "件のレビュー",
       taste: [
         { label: "甘味", score: 3 },
         { label: "塩味", score: 3 },
@@ -329,7 +341,7 @@ window.DORO_CONTENT = {
         { label: "辛味", score: 4 },
         { label: "うま味", score: 5 }
       ],
-      tasteNote: "サンプルの数値です。実際の評価は「世界のひとさじ」のレビューから反映予定です。",
+      tasteNote: "「世界のひとさじ」のレビューに基づく（2026年12月時点）",
       tasteBtn: "「世界のひとさじ」で実際の味の評価を見る",
       tasteUrl: "https://www.oliversauce.com/sekai-hitosaji",
       compareTitle: "こんな味を知っているなら、どろソースもきっと好き",
@@ -565,7 +577,13 @@ window.DORO_CONTENT = {
       featAgedText: "TODO(th): Time in the tank gives a deep, rounded flavor.",
       featSpicy: "TODO(th): Spicy & rich umami",
       featSpicyText: "TODO(th): A peppery kick with strong savory depth.",
-      tasteTitle: "TODO(th): Taste profile",
+      tasteTitle: "คะแนนบน Sekai no Hitosaji",
+      // Real data from Sekai no Hitosaji ("どろソース" listing), checked 15 Dec 2026.
+      // The site has no per-taste "spicy" score, so the overall rating is shown instead of the taste bars.
+      rating: 4.8,
+      reviewCount: 5,
+      ratingOutOf: "จาก 5",
+      reviewCountLabel: "รีวิว",
       taste: [
         { label: "TODO(th): Sweet", score: 3 },
         { label: "TODO(th): Salty", score: 3 },
@@ -573,7 +591,7 @@ window.DORO_CONTENT = {
         { label: "TODO(th): Spicy", score: 4 },
         { label: "TODO(th): Umami", score: 5 }
       ],
-      tasteNote: "ค่าตัวอย่าง – คะแนนจริงจะมาจากรีวิวบน Sekai no Hitosaji",
+      tasteNote: "อ้างอิงจากรีวิวบน Sekai no Hitosaji (ข้อมูล ณ เดือนธันวาคม 2026)",
       tasteBtn: "ดูคะแนนรสชาติจริงบน Sekai no Hitosaji",
       tasteUrl: "https://www.oliversauce.com/sekai-hitosaji",
       compareTitle: "TODO(th): If you know…, you'll like Doro Sauce",

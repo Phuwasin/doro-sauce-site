@@ -21,6 +21,8 @@
       reviews: t.reviews.items.map(function (r) {
         return Object.assign({}, r, { stars: stars(r.rating) });
       }),
+      ratingPct: (t.what.rating / 5 * 100) + '%',
+      ratingText: t.what.rating.toFixed(1),
       regularHeatPct: (t.what.regularHeat / 5 * 100) + '%',
       regularHeatText: t.what.regularHeat + ' / 5',
       spicyHeatPct: (t.what.spicyHeat / 5 * 100) + '%',
