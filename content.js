@@ -14,6 +14,11 @@
 */
 
 window.DORO_CONTENT = {
+  // Site switches. showThai: true shows the ไทย language button (the "th" text below).
+  settings: {
+    showThai: false
+  },
+
   en: {
     proto: "PROTOTYPE – not a working site / プロトタイプ（実際には使えません）",
     langLabel: "Language",

@@ -34,6 +34,7 @@
       thBg: lang === 'th' ? '#5C3A24' : 'transparent',
       thFg: lang === 'th' ? '#FFFFFF' : '#5C3A24',
       thPressed: lang === 'th' ? 'true' : 'false',
+      showThai: !!(C.settings && C.settings.showThai),
       searched: act.searched,
       setEn: act.setEn,
       setJa: act.setJa,
