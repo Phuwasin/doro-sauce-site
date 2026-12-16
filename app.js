@@ -7,7 +7,7 @@
   var C = window.DORO_CONTENT;
   var tpl = document.getElementById('page-template');
   var app = document.getElementById('app');
-  var state = { lang: 'en', searched: false };
+  var state = { lang: 'en', searched: false, modal: null };
 
   // BEGIN VALS (values the layout can use, e.g. {{t.hero.title}})
   function buildVals(C, lang, act) {
@@ -36,8 +36,27 @@
         aria: list.map(function (x) { return x.label + ' ' + x.score; }).join(', ')
       };
     }
+    var P = t.pairing;
+    var worldCards = P.world.map(function (w, i) {
+      return { img: w.img, label: w.country, name: w.name, desc: w.desc, open: function () { act.open('world', i); } };
+    });
+    var recipeCards = P.recipes.map(function (r, i) {
+      return { img: r.img, label: r.time, name: r.title, desc: r.desc, open: function () { act.open('recipe', i); } };
+    });
+    var modal = null;
+    if (act.modal) {
+      var m = act.modal.kind === 'world' ? P.world[act.modal.i] : P.recipes[act.modal.i];
+      modal = act.modal.kind === 'world'
+        ? { img: m.img, label: m.country + ' · ' + m.time, name: m.name, desc: m.desc + ' ' + m.tip, ingredients: m.ingredients, steps: m.steps }
+        : { img: m.img, label: m.time, name: m.title, desc: m.desc, ingredients: m.ingredients, steps: m.steps };
+    }
     return {
       t: t,
+      worldCards: worldCards,
+      recipeCards: recipeCards,
+      modal: modal,
+      closeModal: act.closeModal,
+      stop: function (e) { e.stopPropagation(); },
       taste: t.what.taste.map(function (x) {
         return { label: x.label, pct: (x.score / 5 * 100) + '%', scoreText: x.score + ' / 5' };
       }),
@@ -112,12 +131,19 @@
       setEn: function () { state.lang = 'en'; draw(); },
       setJa: function () { state.lang = 'ja'; draw(); },
       setTh: function () { state.lang = 'th'; draw(); },
-      search: function () { state.searched = true; draw(); }
+      search: function () { state.searched = true; draw(); },
+      modal: state.modal,
+      open: function (kind, i) { state.modal = { kind: kind, i: i }; state.lastFocus = document.activeElement; draw(); var b = document.getElementById('modal-close'); if (b) b.focus(); },
+      closeModal: function () { state.modal = null; draw(); }
     });
     var frag = document.createDocumentFragment();
     render(tpl.content.childNodes, vals, frag);
     app.replaceChildren(frag);
     document.documentElement.lang = state.lang;
+    document.body.style.overflow = state.modal ? 'hidden' : '';
   }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && state.modal) { state.modal = null; draw(); }
+  });
   draw();
 })();

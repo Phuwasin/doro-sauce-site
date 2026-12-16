@@ -9,3 +9,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #C820
 .btn-red:hover{background:#A3121F !important;color:#FFFFFF !important}
 .btn-line:hover{background:#5C3A24 !important;color:#FFFFFF !important}
 .noscroll::-webkit-scrollbar{display:none}
+
+/* Recipe cards */
+.dish-card { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+.dish-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(92,58,36,0.15); }
+.dish-card:focus-visible { outline: 3px solid #C8202F; outline-offset: 2px; }

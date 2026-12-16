@@ -14,11 +14,9 @@
 */
 
 window.DORO_CONTENT = {
-  // Site switches. showThai: true shows the ไทย language button (the "th" text below).
   settings: {
     showThai: false
   },
-
   en: {
     proto: "PROTOTYPE – not a working site / プロトタイプ（実際には使えません）",
     langLabel: "Language",
@@ -33,7 +31,6 @@ window.DORO_CONTENT = {
       { href: "#reviews", label: "Reviews" },
       { href: "#buy", label: "Where to buy" }
     ],
-
     hero: {
       eyebrow: "From Kobe, Japan · Oliver Sauce",
       title: "Doro Sauce",
@@ -48,7 +45,6 @@ window.DORO_CONTENT = {
       img: "images/bottle-regular.svg",
       alt: "Illustration of a Doro Sauce bottle"
     },
-
     about: {
       kicker: "オリバーソースについて",
       title: "A Kobe sauce maker for over 100 years",
@@ -64,7 +60,6 @@ window.DORO_CONTENT = {
       img: "",
       alt: "The Oliver Sauce factory building"
     },
-
     what: {
       kicker: "どろソースとは？",
       title: "What is Doro Sauce?",
@@ -90,13 +85,10 @@ window.DORO_CONTENT = {
       featSpicy: "Spicy & rich umami",
       featSpicyText: "A peppery kick with strong savory depth.",
       tasteTitle: "Rating on Sekai no Hitosaji",
-      // Real data from Sekai no Hitosaji ("Doro sauce" entry), checked 15 Dec 2026.
       rating: 4.5,
       reviewCount: 2,
       ratingOutOf: "out of 5",
       reviewCountLabel: "reviews",
-      // Taste radar (scale 0–5), approximate values read from the Sekai no Hitosaji
-      // "average taste graph" (2 reviews, 15 Dec 2026). Same 7 axes as that site; it has no spicy axis.
       taste: [
         { label: "Sweetness", score: 2 },
         { label: "Sourness", score: 2 },
@@ -125,9 +117,8 @@ window.DORO_CONTENT = {
         { name: "Doro Sauce 5x Spicy", sub: "辛さ5倍どろソース", img: "images/bottle-5x-spicy.svg", text: "About 5 times the spicy components of regular Doro, with a grainy texture like the company's early sauces. For people who want more heat.", best: "Best for: heat lovers. Try a small amount first." },
         { name: "Mala Doro Sauce", sub: "麻辣どろソース", img: "images/bottle-mala.svg", text: "Numbing heat from Sichuan pepper, with a tingling spiciness and umami.", best: "Best for: okonomiyaki, yakisoba, mapo tofu and other Chinese dishes" }
       ],
-      variantNote: "Product descriptions are based on Oliver Sauce's official product information.",
+      variantNote: "Product descriptions are based on Oliver Sauce's official product information."
     },
-
     ingredients: {
       kicker: "原材料と安全性",
       title: "Ingredients & safety",
@@ -154,17 +145,16 @@ window.DORO_CONTENT = {
       labelSub: "This page is a prototype. Allergen and dietary information here is not final.",
       langNote: "Planned languages for this info: English, 日本語, ภาษาไทย (Thai, later)."
     },
-
     pairing: {
       kicker: "料理との相性",
       title: "What to eat it with",
       classicsTitle: "Japanese favorites",
       classics: [
-        { name: "Tonkatsu", tip: "Pour on top" },
-        { name: "Okonomiyaki", tip: "Brush on, with mayo" },
-        { name: "Curry", tip: "One spoonful as a hidden flavor" },
-        { name: "BBQ / yakiniku", tip: "Use as a dip" },
-        { name: "Grilled meat", tip: "A finishing sauce" }
+        { name: "Tonkatsu", tip: "Pour on top", img: "https://images.unsplash.com/photo-1496112774951-bf41010eed5e?auto=format&fit=crop&w=800&q=75" },
+        { name: "Okonomiyaki", tip: "Brush on, with mayo", img: "https://images.unsplash.com/photo-1648221825803-4e02a95bf062?auto=format&fit=crop&w=800&q=75" },
+        { name: "Curry", tip: "One spoonful as a hidden flavor", img: "https://images.unsplash.com/photo-1679279726946-a158b8bcaa23?auto=format&fit=crop&w=800&q=75" },
+        { name: "BBQ / yakiniku", tip: "Use as a dip", img: "https://images.unsplash.com/photo-1494566942107-a6e23c42d69e?auto=format&fit=crop&w=800&q=75" },
+        { name: "Grilled meat", tip: "A finishing sauce", img: "https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=75" }
       ],
       curryImg: "https://images.unsplash.com/photo-1679279726946-a158b8bcaa23?auto=format&fit=crop&w=800&q=75",
       curryAlt: "Japanese katsu curry with rice",
@@ -172,14 +162,86 @@ window.DORO_CONTENT = {
       worldTitle: "Dishes from around the world",
       photoWord: "Photo:",
       world: [
-        { name: "Okonomiyaki", country: "Japan", img: "https://images.unsplash.com/photo-1648221825803-4e02a95bf062?auto=format&fit=crop&w=800&q=75", tip: "The classic: brush on with mayo." },
-        { name: "Moo ping (grilled pork)", country: "Thailand", img: "https://images.unsplash.com/photo-1641638148267-6b157a285fd3?auto=format&fit=crop&w=800&q=75", tip: "Brush on as a glaze while grilling." },
-        { name: "Korean fried chicken", country: "South Korea", img: "https://images.unsplash.com/photo-1795607799315-22a260f1757a?auto=format&fit=crop&w=800&q=75", tip: "Mix Doro with honey for a sweet-spicy glaze." },
-        { name: "BBQ ribs", country: "USA", img: "https://images.unsplash.com/photo-1679711246825-1f2bd51b16d0?auto=format&fit=crop&w=800&q=75", tip: "Brush on in the last minutes of grilling." },
-        { name: "Tacos al pastor", country: "Mexico", img: "https://images.unsplash.com/photo-1568257450982-f9c3c8967b94?auto=format&fit=crop&w=800&q=75", tip: "A dash on the meat filling." },
-        { name: "Fish & chips", country: "UK", img: "https://images.unsplash.com/photo-1611599538235-128e54f1250f?auto=format&fit=crop&w=800&q=75", tip: "Like malt vinegar, but thicker and spicier." },
-        { name: "Patatas bravas", country: "Spain", img: "https://images.unsplash.com/photo-1565599837634-134bc3aadce8?auto=format&fit=crop&w=800&q=75", tip: "Mix with the tomato sauce for extra depth." },
-        { name: "Samosa", country: "India", img: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=75", tip: "Try it as a dip next to chutney." }
+        {
+          name: "Okonomiyaki",
+          country: "Japan",
+          img: "https://images.unsplash.com/photo-1648221825803-4e02a95bf062?auto=format&fit=crop&w=800&q=75",
+          tip: "The classic: brush on with mayo.",
+          desc: "A savory Japanese pancake of cabbage and batter, topped with sauce, mayo and bonito flakes.",
+          ingredients: ["Okonomiyaki (homemade or ready-made)", "Doro Sauce (1 tbsp)", "Mayonnaise"],
+          steps: ["Cook the okonomiyaki until golden on both sides.", "Brush Doro Sauce over the top.", "Add a zigzag of mayo and enjoy."],
+          time: "20 min"
+        },
+        {
+          name: "Moo ping (grilled pork)",
+          country: "Thailand",
+          img: "https://images.unsplash.com/photo-1641638148267-6b157a285fd3?auto=format&fit=crop&w=800&q=75",
+          tip: "Brush on as a glaze while grilling.",
+          desc: "Sweet-salty grilled pork skewers sold at Thai night markets.",
+          ingredients: ["Pork skewers (6)", "Doro Sauce (1 tbsp)", "Honey (1 tsp)"],
+          steps: ["Mix Doro Sauce and honey.", "Grill the skewers until almost cooked.", "Brush on the glaze and grill 1 more minute."],
+          time: "15 min"
+        },
+        {
+          name: "Korean fried chicken",
+          country: "South Korea",
+          img: "https://images.unsplash.com/photo-1795607799315-22a260f1757a?auto=format&fit=crop&w=800&q=75",
+          tip: "Mix Doro with honey for a sweet-spicy glaze.",
+          desc: "Crispy double-fried chicken, often coated in a sweet and spicy glaze.",
+          ingredients: ["Fried chicken (300 g)", "Doro Sauce (1 tbsp)", "Honey (1 tbsp)", "Sesame seeds"],
+          steps: ["Warm Doro Sauce and honey in a pan.", "Toss the fried chicken in the glaze.", "Sprinkle sesame seeds on top."],
+          time: "10 min"
+        },
+        {
+          name: "BBQ ribs",
+          country: "USA",
+          img: "https://images.unsplash.com/photo-1679711246825-1f2bd51b16d0?auto=format&fit=crop&w=800&q=75",
+          tip: "Brush on in the last minutes of grilling.",
+          desc: "Slow-cooked pork ribs with a sticky barbecue glaze from the USA.",
+          ingredients: ["Cooked pork ribs (1 rack)", "BBQ sauce (2 tbsp)", "Doro Sauce (1 tbsp)"],
+          steps: ["Mix BBQ sauce and Doro Sauce.", "Brush it on the ribs.", "Grill or bake for 5 minutes until sticky."],
+          time: "10 min"
+        },
+        {
+          name: "Tacos al pastor",
+          country: "Mexico",
+          img: "https://images.unsplash.com/photo-1568257450982-f9c3c8967b94?auto=format&fit=crop&w=800&q=75",
+          tip: "A dash on the meat filling.",
+          desc: "Mexican street tacos with marinated pork, pineapple and onion.",
+          ingredients: ["Corn tortillas (4)", "Cooked pork (200 g)", "Doro Sauce (2 tsp)"],
+          steps: ["Warm the tortillas.", "Mix the pork with Doro Sauce in a hot pan.", "Fill the tortillas and add onion and cilantro."],
+          time: "15 min"
+        },
+        {
+          name: "Fish & chips",
+          country: "UK",
+          img: "https://images.unsplash.com/photo-1611599538235-128e54f1250f?auto=format&fit=crop&w=800&q=75",
+          tip: "Like malt vinegar, but thicker and spicier.",
+          desc: "Battered fried fish with thick chips, a British classic.",
+          ingredients: ["Fish & chips", "Doro Sauce (1 tbsp)", "Lemon"],
+          steps: ["Put Doro Sauce in a small dish.", "Squeeze lemon over the fish.", "Dip the fish and chips in the sauce."],
+          time: "5 min"
+        },
+        {
+          name: "Patatas bravas",
+          country: "Spain",
+          img: "https://images.unsplash.com/photo-1565599837634-134bc3aadce8?auto=format&fit=crop&w=800&q=75",
+          tip: "Mix with the tomato sauce for extra depth.",
+          desc: "Spanish fried potatoes with a spicy tomato sauce, served as tapas.",
+          ingredients: ["Fried potato cubes (300 g)", "Tomato sauce (3 tbsp)", "Doro Sauce (1 tbsp)"],
+          steps: ["Warm the tomato sauce in a pan.", "Stir in Doro Sauce.", "Pour over the hot potatoes."],
+          time: "10 min"
+        },
+        {
+          name: "Samosa",
+          country: "India",
+          img: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=75",
+          tip: "Try it as a dip next to chutney.",
+          desc: "Indian fried pastry filled with spiced potatoes and peas.",
+          ingredients: ["Samosas (4)", "Doro Sauce (1 tbsp)", "Yogurt (2 tbsp)"],
+          steps: ["Heat the samosas until crispy.", "Mix Doro Sauce with yogurt for a mild dip.", "Serve the dip next to the samosas."],
+          time: "10 min"
+        }
       ],
       worldNote: "Pairing tips are suggestions from our team (sample content).",
       recipesTitle: "3-ingredient recipes",
@@ -191,46 +253,53 @@ window.DORO_CONTENT = {
           title: "Doro fried-egg rice",
           time: "5 min",
           ingredients: ["Rice (1 bowl)", "Egg (1)", "Doro Sauce (1 tsp)"],
-          steps: ["Fry the egg, sunny side up.", "Put it on hot rice.", "Drizzle Doro Sauce and enjoy."]
+          steps: ["Fry the egg, sunny side up.", "Put it on hot rice.", "Drizzle Doro Sauce and enjoy."],
+          img: "https://images.unsplash.com/photo-1654155291968-9e752558a268?auto=format&fit=crop&w=800&q=75",
+          desc: "A quick lunch: a runny egg and a little Doro Sauce on hot rice."
         },
         {
           title: "Pork & cabbage stir-fry",
           time: "10 min",
           ingredients: ["Sliced pork (150 g)", "Cabbage (1/8)", "Doro Sauce (1 tbsp)"],
-          steps: ["Stir-fry the pork until cooked.", "Add the cabbage and cook 2 minutes.", "Add Doro Sauce and mix well."]
+          steps: ["Stir-fry the pork until cooked.", "Add the cabbage and cook 2 minutes.", "Add Doro Sauce and mix well."],
+          img: "https://images.unsplash.com/photo-1786114331672-f8c7d45ff6b7?auto=format&fit=crop&w=800&q=75",
+          desc: "Pork and vegetables stir-fried with Doro Sauce. Great with rice."
         },
         {
           title: "Easy sauce noodles",
           time: "12 min",
           ingredients: ["Yakisoba noodles (1 pack)", "Frozen mixed vegetables (1 cup)", "Doro Sauce (1–2 tbsp)"],
-          steps: ["Loosen the noodles.", "Stir-fry them with the vegetables.", "Add Doro Sauce and toss."]
+          steps: ["Loosen the noodles.", "Stir-fry them with the vegetables.", "Add Doro Sauce and toss."],
+          img: "https://images.unsplash.com/photo-1674516584901-e6d78a62f0df?auto=format&fit=crop&w=800&q=75",
+          desc: "Yakisoba-style noodles with a spicy, rich Doro flavor."
         }
       ],
       mixTitle: "Mix it: Doro + another sauce",
       ratioLabel: "Doro : other",
       goodFor: "Good for",
       mix: [
-        { plus: "Mayo", ratio: "1 : 1", result: "Creamy & mild", use: "Okonomiyaki, fries, sandwiches" },
-        { plus: "Ketchup", ratio: "1 : 2", result: "Sweet & tangy", use: "Burgers, hot dogs, omelet rice" },
-        { plus: "Honey", ratio: "2 : 1", result: "Milder taste for kids", use: "Grilled chicken, meatballs" },
-        { plus: "Butter", ratio: "1 tbsp + 10 g", result: "Rich & glossy", use: "Steak, sautéed mushrooms" }
+        { plus: "Mayo", ratio: "1 : 1", result: "Creamy & mild", use: "Okonomiyaki, fries, sandwiches", icon: "images/mix-mayo.svg" },
+        { plus: "Ketchup", ratio: "1 : 2", result: "Sweet & tangy", use: "Burgers, hot dogs, omelet rice", icon: "images/mix-ketchup.svg" },
+        { plus: "Honey", ratio: "2 : 1", result: "Milder taste for kids", use: "Grilled chicken, meatballs", icon: "images/mix-honey.svg" },
+        { plus: "Butter", ratio: "1 tbsp + 10 g", result: "Rich & glossy", use: "Steak, sautéed mushrooms", icon: "images/mix-butter.svg" }
       ],
-      mixNote: "Sample ratios. Adjust to taste."
+      mixNote: "Sample ratios. Adjust to taste.",
+      cardOpen: "See recipe",
+      close: "Close",
+      modalIngredients: "Ingredients",
+      modalSteps: "Steps",
+      modalSample: "Sample recipe made by our team. Adjust to taste."
     },
-
     videos: {
       kicker: "ショート動画",
       title: "Short videos",
-      lead: "Quick vertical videos, made for phones.",
-      phLabel: "Video placeholder (9:16)",
+      lead: "Videos about Doro Sauce from YouTube. Videos belong to their creators.",
       items: [
-        { title: "How to use Doro Sauce in 30 seconds", length: "0:30" },
-        { title: "Doro Sauce burger with 3 ingredients", length: "0:45" },
-        { title: "Regular vs 5x Spicy: taste test", length: "0:40" },
-        { title: "Inside the Kobe factory: tanks & aging", length: "1:00" }
+        { youtube: "8lB4G1R3a88", title: "Doro Sauce video (title TBC)" },
+        { youtube: "C9MGus_NzPI", title: "Beef tendon yakisoba with Doro Sauce (Japanese)" },
+        { youtube: "4_ynl9l6qUg", title: "Spicy Doro Sauce yakisoba (Japanese)" }
       ]
     },
-
     reviews: {
       kicker: "みんなの声",
       title: "What people say",
@@ -246,7 +315,6 @@ window.DORO_CONTENT = {
       moreBtn: "See more reviews on Sekai no Hitosaji",
       moreUrl: "https://www.oliversauce.com/sekai-hitosaji"
     },
-
     buy: {
       kicker: "購入方法",
       title: "Where to buy",
@@ -273,12 +341,11 @@ window.DORO_CONTENT = {
       eventCall: "Join with your family!",
       eventText: "Try Regular and 5x Spicy, plus a honey mix for kids."
     },
-
     footer: {
       line1: "Doro Sauce prototype · CEP @ Shibaura Institute of Technology × Oliver Sauce",
-      line2: "Student project. Not the official Oliver Sauce website. Food photos are free photos from Unsplash; bottle and tank pictures are illustrations made for this prototype. Videos, reviews and store data are placeholders.",
+      line2: "Student project. Not the official Oliver Sauce website. Food photos are free photos from Unsplash; bottle and tank pictures are illustrations made for this prototype. Reviews and store data are placeholders.",
       creditsTitle: "Photo credits",
-      creditsNote: "Food photos are free to use under the Unsplash License.",
+      creditsNote: "Food photos are free to use under the Unsplash License. Videos are embedded from YouTube and belong to their creators.",
       credits: [
         { what: "Katsu curry", by: "Photo by Xavier Chng on Unsplash", url: "https://unsplash.com/photos/hEeA50ZHo4o" },
         { what: "Okonomiyaki", by: "Photo by Roméo A. on Unsplash", url: "https://unsplash.com/photos/LcIqgBlYxGU" },
@@ -289,11 +356,16 @@ window.DORO_CONTENT = {
         { what: "Fish & chips", by: "Photo by Davey Gravy on Unsplash", url: "https://unsplash.com/photos/YpQGo0QTshE" },
         { what: "Patatas bravas", by: "Photo by Nacho Carretero Molero on Unsplash", url: "https://unsplash.com/photos/vzIgmhbEN9w" },
         { what: "Samosa", by: "Photo by kabir cheema on Unsplash", url: "https://unsplash.com/photos/8T9AVksyt7s" },
+        { what: "Tonkatsu", by: "Photo by charlesdeluvio on Unsplash", url: "https://unsplash.com/photos/BYgDxSJBqJw" },
+        { what: "Yakiniku", by: "Photo by Prastika Herlianti on Unsplash", url: "https://unsplash.com/photos/9Fe-okueDQQ" },
+        { what: "Grilled steak", by: "Photo by Tim Toomey on Unsplash", url: "https://unsplash.com/photos/pe9dvM1rQkM" },
+        { what: "Fried-egg rice", by: "Photo by fariz albar on Unsplash", url: "https://unsplash.com/photos/c00mHdiHsgQ" },
+        { what: "Stir-fry", by: "Photo by tommao wang on Unsplash", url: "https://unsplash.com/photos/FYRbiNl3kCU" },
+        { what: "Sauce noodles", by: "Photo by Kawê Rodrigues on Unsplash", url: "https://unsplash.com/photos/zYi4wOI6zyo" },
         { what: "Bottle and tank pictures", by: "Original illustrations made for this prototype", url: "", noUrl: true }
       ]
     }
   },
-
   ja: {
     proto: "PROTOTYPE – not a working site / プロトタイプ（実際には使えません）",
     langLabel: "言語",
@@ -308,7 +380,6 @@ window.DORO_CONTENT = {
       { href: "#reviews", label: "レビュー" },
       { href: "#buy", label: "購入方法" }
     ],
-
     hero: {
       eyebrow: "神戸生まれ・オリバーソース",
       title: "どろソース",
@@ -323,7 +394,6 @@ window.DORO_CONTENT = {
       img: "images/bottle-regular.svg",
       alt: "どろソースのボトルのイラスト"
     },
-
     about: {
       kicker: "ABOUT OLIVER SAUCE",
       title: "神戸で100年以上のソースづくり",
@@ -339,7 +409,6 @@ window.DORO_CONTENT = {
       img: "",
       alt: "オリバーソースの工場"
     },
-
     what: {
       kicker: "WHAT IS DORO SAUCE?",
       title: "どろソースとは？",
@@ -365,7 +434,6 @@ window.DORO_CONTENT = {
       featSpicy: "スパイシーで濃いうま味",
       featSpicyText: "ピリッとした辛さと、しっかりしたうま味。",
       tasteTitle: "「世界のひとさじ」での評価",
-      // Real data from Sekai no Hitosaji ("Doro sauce" entry), checked 15 Dec 2026.
       rating: 4.5,
       reviewCount: 2,
       ratingOutOf: "／5",
@@ -398,9 +466,8 @@ window.DORO_CONTENT = {
         { name: "辛さ5倍どろソース", sub: "5x Spicy", img: "images/bottle-5x-spicy.svg", text: "辛み成分がどろソースの約5倍。香辛料にこだわり、創業当時のようなザラザラした食感に仕上げました。", best: "おすすめ：辛いもの好きの方に。まずは少量から。" },
         { name: "麻辣どろソース", sub: "Mala", img: "images/bottle-mala.svg", text: "四川山椒を使った、舌がヒリヒリしびれる辛さと旨さが特徴。", best: "おすすめ：お好み焼き、焼きそば、麻婆豆腐などの中華料理" }
       ],
-      variantNote: "商品説明はオリバーソースの公式商品情報をもとにしています。",
+      variantNote: "商品説明はオリバーソースの公式商品情報をもとにしています。"
     },
-
     ingredients: {
       kicker: "INGREDIENTS & SAFETY",
       title: "原材料と安全性",
@@ -427,17 +494,16 @@ window.DORO_CONTENT = {
       labelSub: "このページはプロトタイプです。アレルゲン等の情報は確定ではありません。",
       langNote: "この情報の対応予定言語：English、日本語、ภาษาไทย（タイ語・今後追加）。"
     },
-
     pairing: {
       kicker: "FOOD PAIRING",
       title: "どんな料理に合う？",
       classicsTitle: "日本の定番",
       classics: [
-        { name: "とんかつ", tip: "上からかけて" },
-        { name: "お好み焼き", tip: "マヨネーズと一緒に塗って" },
-        { name: "カレー", tip: "隠し味にひとさじ" },
-        { name: "バーベキュー・焼肉", tip: "つけだれに" },
-        { name: "肉料理", tip: "仕上げのソースに" }
+        { name: "とんかつ", tip: "上からかけて", img: "https://images.unsplash.com/photo-1496112774951-bf41010eed5e?auto=format&fit=crop&w=800&q=75" },
+        { name: "お好み焼き", tip: "マヨネーズと一緒に塗って", img: "https://images.unsplash.com/photo-1648221825803-4e02a95bf062?auto=format&fit=crop&w=800&q=75" },
+        { name: "カレー", tip: "隠し味にひとさじ", img: "https://images.unsplash.com/photo-1679279726946-a158b8bcaa23?auto=format&fit=crop&w=800&q=75" },
+        { name: "バーベキュー・焼肉", tip: "つけだれに", img: "https://images.unsplash.com/photo-1494566942107-a6e23c42d69e?auto=format&fit=crop&w=800&q=75" },
+        { name: "肉料理", tip: "仕上げのソースに", img: "https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=75" }
       ],
       curryImg: "https://images.unsplash.com/photo-1679279726946-a158b8bcaa23?auto=format&fit=crop&w=800&q=75",
       curryAlt: "日本のカツカレー",
@@ -445,14 +511,86 @@ window.DORO_CONTENT = {
       worldTitle: "世界の料理にも",
       photoWord: "写真：",
       world: [
-        { name: "お好み焼き", country: "日本", img: "https://images.unsplash.com/photo-1648221825803-4e02a95bf062?auto=format&fit=crop&w=800&q=75", tip: "定番。マヨネーズと一緒に塗って。" },
-        { name: "ムーピン（焼き豚串）", country: "タイ", img: "https://images.unsplash.com/photo-1641638148267-6b157a285fd3?auto=format&fit=crop&w=800&q=75", tip: "焼きながらたれとして塗って。" },
-        { name: "ヤンニョムチキン", country: "韓国", img: "https://images.unsplash.com/photo-1795607799315-22a260f1757a?auto=format&fit=crop&w=800&q=75", tip: "はちみつと混ぜて甘辛いたれに。" },
-        { name: "BBQリブ", country: "アメリカ", img: "https://images.unsplash.com/photo-1679711246825-1f2bd51b16d0?auto=format&fit=crop&w=800&q=75", tip: "焼き上がりの数分前に塗って。" },
-        { name: "タコス・アル・パストール", country: "メキシコ", img: "https://images.unsplash.com/photo-1568257450982-f9c3c8967b94?auto=format&fit=crop&w=800&q=75", tip: "具の肉に少しかけて。" },
-        { name: "フィッシュ＆チップス", country: "イギリス", img: "https://images.unsplash.com/photo-1611599538235-128e54f1250f?auto=format&fit=crop&w=800&q=75", tip: "モルトビネガーのように。より濃厚でスパイシー。" },
-        { name: "パタタス・ブラバス", country: "スペイン", img: "https://images.unsplash.com/photo-1565599837634-134bc3aadce8?auto=format&fit=crop&w=800&q=75", tip: "トマトソースに混ぜてコクをプラス。" },
-        { name: "サモサ", country: "インド", img: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=75", tip: "チャツネの横にディップとして。" }
+        {
+          name: "お好み焼き",
+          country: "日本",
+          img: "https://images.unsplash.com/photo-1648221825803-4e02a95bf062?auto=format&fit=crop&w=800&q=75",
+          tip: "定番。マヨネーズと一緒に塗って。",
+          desc: "キャベツと生地を焼いた日本の粉もの。ソース、マヨネーズ、かつお節をのせて。",
+          ingredients: ["お好み焼き（手作りまたは市販）", "どろソース（大さじ1）", "マヨネーズ"],
+          steps: ["お好み焼きを両面こんがり焼く。", "表面にどろソースを塗る。", "マヨネーズをかけて完成。"],
+          time: "20分"
+        },
+        {
+          name: "ムーピン（焼き豚串）",
+          country: "タイ",
+          img: "https://images.unsplash.com/photo-1641638148267-6b157a285fd3?auto=format&fit=crop&w=800&q=75",
+          tip: "焼きながらたれとして塗って。",
+          desc: "タイの夜市で人気の、甘じょっぱい豚肉の串焼き。",
+          ingredients: ["豚肉の串（6本）", "どろソース（大さじ1）", "はちみつ（小さじ1）"],
+          steps: ["どろソースとはちみつを混ぜる。", "串をほぼ火が通るまで焼く。", "たれを塗って、さらに1分焼く。"],
+          time: "15分"
+        },
+        {
+          name: "ヤンニョムチキン",
+          country: "韓国",
+          img: "https://images.unsplash.com/photo-1795607799315-22a260f1757a?auto=format&fit=crop&w=800&q=75",
+          tip: "はちみつと混ぜて甘辛いたれに。",
+          desc: "二度揚げしたカリカリのチキンに、甘辛いたれをからめた韓国料理。",
+          ingredients: ["フライドチキン（300g）", "どろソース（大さじ1）", "はちみつ（大さじ1）", "ごま"],
+          steps: ["フライパンでどろソースとはちみつを温める。", "チキンをたれにからめる。", "ごまをふる。"],
+          time: "10分"
+        },
+        {
+          name: "BBQリブ",
+          country: "アメリカ",
+          img: "https://images.unsplash.com/photo-1679711246825-1f2bd51b16d0?auto=format&fit=crop&w=800&q=75",
+          tip: "焼き上がりの数分前に塗って。",
+          desc: "じっくり焼いた豚スペアリブに、照りのあるBBQソース。アメリカの定番。",
+          ingredients: ["加熱済みスペアリブ（1枚）", "BBQソース（大さじ2）", "どろソース（大さじ1）"],
+          steps: ["BBQソースとどろソースを混ぜる。", "リブに塗る。", "照りが出るまで5分焼く。"],
+          time: "10分"
+        },
+        {
+          name: "タコス・アル・パストール",
+          country: "メキシコ",
+          img: "https://images.unsplash.com/photo-1568257450982-f9c3c8967b94?auto=format&fit=crop&w=800&q=75",
+          tip: "具の肉に少しかけて。",
+          desc: "味付け豚肉、パイナップル、玉ねぎをのせたメキシコの屋台タコス。",
+          ingredients: ["コーントルティーヤ（4枚）", "加熱済み豚肉（200g）", "どろソース（小さじ2）"],
+          steps: ["トルティーヤを温める。", "熱したフライパンで豚肉とどろソースを炒める。", "トルティーヤにのせ、玉ねぎとパクチーを添える。"],
+          time: "15分"
+        },
+        {
+          name: "フィッシュ＆チップス",
+          country: "イギリス",
+          img: "https://images.unsplash.com/photo-1611599538235-128e54f1250f?auto=format&fit=crop&w=800&q=75",
+          tip: "モルトビネガーのように。より濃厚でスパイシー。",
+          desc: "衣をつけて揚げた白身魚と太いポテト。イギリスの定番。",
+          ingredients: ["フィッシュ＆チップス", "どろソース（大さじ1）", "レモン"],
+          steps: ["小皿にどろソースを入れる。", "魚にレモンをしぼる。", "魚とポテトをソースにつけて食べる。"],
+          time: "5分"
+        },
+        {
+          name: "パタタス・ブラバス",
+          country: "スペイン",
+          img: "https://images.unsplash.com/photo-1565599837634-134bc3aadce8?auto=format&fit=crop&w=800&q=75",
+          tip: "トマトソースに混ぜてコクをプラス。",
+          desc: "揚げたじゃがいもにピリ辛トマトソース。スペインのタパス。",
+          ingredients: ["揚げたじゃがいも（300g）", "トマトソース（大さじ3）", "どろソース（大さじ1）"],
+          steps: ["フライパンでトマトソースを温める。", "どろソースを混ぜる。", "熱いじゃがいもにかける。"],
+          time: "10分"
+        },
+        {
+          name: "サモサ",
+          country: "インド",
+          img: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=75",
+          tip: "チャツネの横にディップとして。",
+          desc: "スパイスで味付けしたじゃがいもと豆を包んで揚げた、インドの軽食。",
+          ingredients: ["サモサ（4個）", "どろソース（大さじ1）", "ヨーグルト（大さじ2）"],
+          steps: ["サモサをカリッと温める。", "どろソースとヨーグルトを混ぜて、まろやかなディップに。", "サモサに添える。"],
+          time: "10分"
+        }
       ],
       worldNote: "組み合わせのヒントはチームからの提案です（サンプル）。",
       recipesTitle: "3つの材料でできるレシピ",
@@ -464,46 +602,53 @@ window.DORO_CONTENT = {
           title: "どろソース目玉焼きごはん",
           time: "5分",
           ingredients: ["ごはん（1杯）", "卵（1個）", "どろソース（小さじ1）"],
-          steps: ["目玉焼きを焼く。", "温かいごはんにのせる。", "どろソースをかけて完成。"]
+          steps: ["目玉焼きを焼く。", "温かいごはんにのせる。", "どろソースをかけて完成。"],
+          img: "https://images.unsplash.com/photo-1654155291968-9e752558a268?auto=format&fit=crop&w=800&q=75",
+          desc: "温かいごはんに半熟の目玉焼きとどろソース。すぐできるお昼に。"
         },
         {
           title: "豚キャベツのどろソース炒め",
           time: "10分",
           ingredients: ["豚こま肉（150g）", "キャベツ（1/8個）", "どろソース（大さじ1）"],
-          steps: ["豚肉に火が通るまで炒める。", "キャベツを加えて2分炒める。", "どろソースを加えて全体にからめる。"]
+          steps: ["豚肉に火が通るまで炒める。", "キャベツを加えて2分炒める。", "どろソースを加えて全体にからめる。"],
+          img: "https://images.unsplash.com/photo-1786114331672-f8c7d45ff6b7?auto=format&fit=crop&w=800&q=75",
+          desc: "豚肉と野菜をどろソースで炒めて。ごはんがすすみます。"
         },
         {
           title: "かんたんソース焼きそば",
           time: "12分",
           ingredients: ["焼きそば麺（1玉）", "冷凍ミックス野菜（1カップ）", "どろソース（大さじ1〜2）"],
-          steps: ["麺をほぐす。", "野菜と一緒に炒める。", "どろソースを加えて混ぜる。"]
+          steps: ["麺をほぐす。", "野菜と一緒に炒める。", "どろソースを加えて混ぜる。"],
+          img: "https://images.unsplash.com/photo-1674516584901-e6d78a62f0df?auto=format&fit=crop&w=800&q=75",
+          desc: "どろソースでピリ辛・濃厚な焼きそば風。"
         }
       ],
       mixTitle: "まぜてアレンジ：どろソース＋α",
       ratioLabel: "どろ：相手",
       goodFor: "おすすめ",
       mix: [
-        { plus: "マヨネーズ", ratio: "1：1", result: "まろやかでクリーミー", use: "お好み焼き、ポテト、サンドイッチ" },
-        { plus: "ケチャップ", ratio: "1：2", result: "甘酸っぱい味", use: "ハンバーガー、ホットドッグ、オムライス" },
-        { plus: "はちみつ", ratio: "2：1", result: "子ども向けのやさしい味", use: "焼き鳥、ミートボール" },
-        { plus: "バター", ratio: "大さじ1＋10g", result: "コクとつや", use: "ステーキ、きのこのソテー" }
+        { plus: "マヨネーズ", ratio: "1：1", result: "まろやかでクリーミー", use: "お好み焼き、ポテト、サンドイッチ", icon: "images/mix-mayo.svg" },
+        { plus: "ケチャップ", ratio: "1：2", result: "甘酸っぱい味", use: "ハンバーガー、ホットドッグ、オムライス", icon: "images/mix-ketchup.svg" },
+        { plus: "はちみつ", ratio: "2：1", result: "子ども向けのやさしい味", use: "焼き鳥、ミートボール", icon: "images/mix-honey.svg" },
+        { plus: "バター", ratio: "大さじ1＋10g", result: "コクとつや", use: "ステーキ、きのこのソテー", icon: "images/mix-butter.svg" }
       ],
-      mixNote: "割合はサンプルです。お好みで調整してください。"
+      mixNote: "割合はサンプルです。お好みで調整してください。",
+      cardOpen: "レシピを見る",
+      close: "閉じる",
+      modalIngredients: "材料",
+      modalSteps: "作り方",
+      modalSample: "チームが考えたサンプルレシピです。お好みで調整してください。"
     },
-
     videos: {
       kicker: "SHORT VIDEOS",
       title: "ショート動画",
-      lead: "スマホで見やすい、縦型の短い動画。",
-      phLabel: "動画プレースホルダー（9:16）",
+      lead: "YouTubeにあるどろソースの動画です。動画の権利は各投稿者にあります。",
       items: [
-        { title: "30秒でわかる どろソースの使い方", length: "0:30" },
-        { title: "3つの材料で どろソースバーガー", length: "0:45" },
-        { title: "レギュラー vs 辛さ5倍 食べ比べ", length: "0:40" },
-        { title: "神戸の工場へ：タンクと熟成", length: "1:00" }
+        { youtube: "8lB4G1R3a88", title: "どろソースの動画（タイトル確認中）" },
+        { youtube: "C9MGus_NzPI", title: "どろソースで作る牛すじ焼きそば" },
+        { youtube: "4_ynl9l6qUg", title: "どろソース焼きそば" }
       ]
     },
-
     reviews: {
       kicker: "REVIEWS",
       title: "みんなの声",
@@ -519,7 +664,6 @@ window.DORO_CONTENT = {
       moreBtn: "「世界のひとさじ」でもっと見る",
       moreUrl: "https://www.oliversauce.com/sekai-hitosaji"
     },
-
     buy: {
       kicker: "WHERE TO BUY",
       title: "購入方法",
@@ -546,12 +690,11 @@ window.DORO_CONTENT = {
       eventCall: "家族みんなで参加しよう！",
       eventText: "レギュラーと辛さ5倍、子ども向けのはちみつミックスを試食できます。"
     },
-
     footer: {
       line1: "どろソース プロトタイプ・芝浦工業大学 CEP × オリバーソース",
-      line2: "学生によるプロジェクトです。オリバーソースの公式サイトではありません。料理の写真はUnsplashのフリー写真、ボトルとタンクの絵はこのプロトタイプ用に作成したイラストです。動画・レビュー・店舗データは仮のものです。",
+      line2: "学生によるプロジェクトです。オリバーソースの公式サイトではありません。料理の写真はUnsplashのフリー写真、ボトルとタンクの絵はこのプロトタイプ用に作成したイラストです。レビュー・店舗データは仮のものです。",
       creditsTitle: "写真クレジット",
-      creditsNote: "料理の写真はUnsplashライセンス（無料・商用可）のものです。",
+      creditsNote: "料理の写真はUnsplashライセンス（無料・商用可）のものです。動画はYouTubeから埋め込んでおり、権利は各投稿者にあります。",
       credits: [
         { what: "カツカレー", by: "Xavier Chng / Unsplash", url: "https://unsplash.com/photos/hEeA50ZHo4o" },
         { what: "お好み焼き", by: "Roméo A. / Unsplash", url: "https://unsplash.com/photos/LcIqgBlYxGU" },
@@ -562,49 +705,48 @@ window.DORO_CONTENT = {
         { what: "フィッシュ＆チップス", by: "Davey Gravy / Unsplash", url: "https://unsplash.com/photos/YpQGo0QTshE" },
         { what: "パタタス・ブラバス", by: "Nacho Carretero Molero / Unsplash", url: "https://unsplash.com/photos/vzIgmhbEN9w" },
         { what: "サモサ", by: "kabir cheema / Unsplash", url: "https://unsplash.com/photos/8T9AVksyt7s" },
+        { what: "とんかつ", by: "charlesdeluvio / Unsplash", url: "https://unsplash.com/photos/BYgDxSJBqJw" },
+        { what: "焼肉", by: "Prastika Herlianti / Unsplash", url: "https://unsplash.com/photos/9Fe-okueDQQ" },
+        { what: "ステーキ", by: "Tim Toomey / Unsplash", url: "https://unsplash.com/photos/pe9dvM1rQkM" },
+        { what: "目玉焼きごはん", by: "fariz albar / Unsplash", url: "https://unsplash.com/photos/c00mHdiHsgQ" },
+        { what: "炒め物", by: "tommao wang / Unsplash", url: "https://unsplash.com/photos/FYRbiNl3kCU" },
+        { what: "ソース焼きそば", by: "Kawê Rodrigues / Unsplash", url: "https://unsplash.com/photos/zYi4wOI6zyo" },
         { what: "ボトルとタンクの絵", by: "このプロトタイプ用に作成したオリジナルイラスト", url: "", noUrl: true }
       ]
     }
   },
-
-  /*
-    THAI (ภาษาไทย) – NOT TRANSLATED YET.
-    Every "TODO(th): ..." below shows the English text to translate.
-    Replace the whole string (including "TODO(th): ") with Thai.
-    Numbers (scores, heat, ratings) must match "en" and "ja"; do not change them here.
-  */
   th: {
     proto: "PROTOTYPE – not a working site / プロトタイプ（実際には使えません）",
-    langLabel: "TODO(th): Language",
-    navLabel: "TODO(th): Page sections",
-    brandSub: "TODO(th): KOBE · SINCE 1923",
+    langLabel: "Language",
+    navLabel: "Page sections",
+    brandSub: "KOBE · SINCE 1923",
     nav: [
-      { href: "#about", label: "TODO(th): About" },
-      { href: "#doro", label: "TODO(th): Doro Sauce" },
-      { href: "#ingredients", label: "TODO(th): Ingredients" },
-      { href: "#pairing", label: "TODO(th): Food pairing" },
-      { href: "#videos", label: "TODO(th): Videos" },
-      { href: "#reviews", label: "TODO(th): Reviews" },
-      { href: "#buy", label: "TODO(th): Where to buy" }
+      { href: "#about", label: "About" },
+      { href: "#doro", label: "Doro Sauce" },
+      { href: "#ingredients", label: "Ingredients" },
+      { href: "#pairing", label: "Food pairing" },
+      { href: "#videos", label: "Videos" },
+      { href: "#reviews", label: "Reviews" },
+      { href: "#buy", label: "Where to buy" }
     ],
     hero: {
-      eyebrow: "TODO(th): From Kobe, Japan · Oliver Sauce",
-      title: "TODO(th): Doro Sauce",
-      tagline: "TODO(th): The thick, spicy, long-aged sauce from the bottom of the tank.",
-      lead: "TODO(th): A few drops add deep umami and a gentle kick to meat, noodles, burgers and more. Here is what it is, what is in it, and how to enjoy it.",
-      ctaBuy: "TODO(th): Where to buy",
-      ctaLearn: "TODO(th): What is Doro Sauce?",
-      fact1: "TODO(th): Made in Kobe since 1923",
-      fact2: "TODO(th): Long-aged",
-      fact3: "TODO(th): Thick & spicy",
+      eyebrow: "From Kobe, Japan · Oliver Sauce",
+      title: "Doro Sauce",
+      tagline: "The thick, spicy, long-aged sauce from the bottom of the tank.",
+      lead: "A few drops add deep umami and a gentle kick to meat, noodles, burgers and more. Here is what it is, what is in it, and how to enjoy it.",
+      ctaBuy: "Where to buy",
+      ctaLearn: "What is Doro Sauce?",
+      fact1: "Made in Kobe since 1923",
+      fact2: "Long-aged",
+      fact3: "Thick & spicy",
       photo: "Photo: Doro Sauce bottle",
       img: "images/bottle-regular.svg",
       alt: "Illustration of a Doro Sauce bottle"
     },
     about: {
-      kicker: "TODO(th): オリバーソースについて",
-      title: "TODO(th): A Kobe sauce maker for over 100 years",
-      lead: "TODO(th): Oliver Sauce has made sauces in Kobe since 1923. Kobe is a port city with a long history of Western-style food, and sauce is part of everyday cooking here.",
+      kicker: "オリバーソースについて",
+      title: "A Kobe sauce maker for over 100 years",
+      lead: "Oliver Sauce has made sauces in Kobe since 1923. Kobe is a port city with a long history of Western-style food, and sauce is part of everyday cooking here.",
       timeline: [
         { year: "1923", title: "Founded in Kobe", text: "The company starts making sauce in Kobe." },
         { year: "1948", title: "Japan's first tonkatsu sauce", text: "Oliver Sauce creates a thick sauce for tonkatsu (breaded pork cutlet), the first of its kind in Japan." },
@@ -617,12 +759,12 @@ window.DORO_CONTENT = {
       alt: "The Oliver Sauce factory building"
     },
     what: {
-      kicker: "TODO(th): どろソースとは？",
-      title: "TODO(th): What is Doro Sauce?",
-      officialLink: "หน้าเว็บทางการของ Doro Sauce (ภาษาญี่ปุ่น)",
+      kicker: "どろソースとは？",
+      title: "What is Doro Sauce?",
+      officialLink: "Official Doro Sauce page (Japanese)",
       officialUrl: "https://www.oliversauce.com/doro/",
-      nameTitle: "TODO(th): The name: “doro” means “mud”",
-      nameRomaji: "TODO(th): doro = mud",
+      nameTitle: "The name: “doro” means “mud”",
+      nameRomaji: "doro = mud",
       steps: [
         { n: "1", title: "Collect the ingredients", text: "Vegetables, fruits and spices are gathered and put into the cooking vats." },
         { n: "2", title: "Heat and stir", text: "Everything is heated while it is stirred." },
@@ -633,40 +775,39 @@ window.DORO_CONTENT = {
       processImg: "images/tank-doro.svg",
       processAlt: "Inside the aging tank: Worcestershire sauce on top, the thick doro sediment at the bottom",
       processCaption: "Inside the tank: the sediment at the bottom becomes Doro (illustration made for this prototype)",
-      featuresTitle: "TODO(th): Three key features",
-      featThick: "TODO(th): Thick texture",
-      featThickText: "TODO(th): It clings to food instead of running off.",
-      featAged: "TODO(th): Long-aged",
-      featAgedText: "TODO(th): Time in the tank gives a deep, rounded flavor.",
-      featSpicy: "TODO(th): Spicy & rich umami",
-      featSpicyText: "TODO(th): A peppery kick with strong savory depth.",
-      tasteTitle: "คะแนนบน Sekai no Hitosaji",
-      // Real data from Sekai no Hitosaji ("Doro sauce" entry), checked 15 Dec 2026.
+      featuresTitle: "Three key features",
+      featThick: "Thick texture",
+      featThickText: "It clings to food instead of running off.",
+      featAged: "Long-aged",
+      featAgedText: "Time in the tank gives a deep, rounded flavor.",
+      featSpicy: "Spicy & rich umami",
+      featSpicyText: "A peppery kick with strong savory depth.",
+      tasteTitle: "Rating on Sekai no Hitosaji",
       rating: 4.5,
       reviewCount: 2,
-      ratingOutOf: "จาก 5",
-      reviewCountLabel: "รีวิว",
+      ratingOutOf: "out of 5",
+      reviewCountLabel: "reviews",
       taste: [
-        { label: "ความหวาน", score: 2 },
-        { label: "ความเปรี้ยว", score: 2 },
-        { label: "ความขม", score: 0.5 },
-        { label: "อูมามิ", score: 4 },
-        { label: "ความเค็ม", score: 2 },
-        { label: "ความเข้มข้น", score: 2 },
-        { label: "กลิ่นหอม", score: 2 }
+        { label: "Sweetness", score: 2 },
+        { label: "Sourness", score: 2 },
+        { label: "Bitterness", score: 0.5 },
+        { label: "Umami", score: 4 },
+        { label: "Saltiness", score: 2 },
+        { label: "Richness", score: 2 },
+        { label: "Aroma", score: 2 }
       ],
-      tasteNote: "ค่าโดยประมาณที่อ่านจากกราฟรสชาติเฉลี่ยของ Sekai no Hitosaji จากรีวิว 2 รายการ (ข้อมูล ณ 15 ธันวาคม 2026)",
-      tasteBtn: "ดูคะแนนรสชาติจริงบน Sekai no Hitosaji",
+      tasteNote: "Approximate values read from the Sekai no Hitosaji average taste graph, based on 2 reviews (as of Dec 15, 2026).",
+      tasteBtn: "See real taste ratings on Sekai no Hitosaji",
       tasteUrl: "https://www.oliversauce.com/sekai-hitosaji",
-      compareTitle: "TODO(th): If you know…, you'll like Doro Sauce",
-      draftLabel: "TODO(th): Draft",
-      ifKnow: "TODO(th): If you know",
+      compareTitle: "If you know…, you'll like Doro Sauce",
+      draftLabel: "Draft",
+      ifKnow: "If you know",
       ifKnowAfter: "",
       compare: [
-        { know: "TODO(th): Worcestershire sauce", text: "TODO(th): Think of a thicker, spicier, more concentrated cousin." },
-        { know: "TODO(th): BBQ sauce", text: "TODO(th): Similar depth and fruitiness, but less sweet and more spicy." },
-        { know: "TODO(th): Steak sauce", text: "TODO(th): Tangy and savory like steak sauce, with a stronger peppery finish." },
-        { know: "TODO(th): Tonkatsu sauce", text: "TODO(th): Same family, but darker and spicier. A little goes a long way." }
+        { know: "Worcestershire sauce", text: "Think of a thicker, spicier, more concentrated cousin." },
+        { know: "BBQ sauce", text: "Similar depth and fruitiness, but less sweet and more spicy." },
+        { know: "Steak sauce", text: "Tangy and savory like steak sauce, with a stronger peppery finish." },
+        { know: "Tonkatsu sauce", text: "Same family, but darker and spicier. A little goes a long way." }
       ],
       variantsTitle: "Three kinds",
       variants: [
@@ -674,12 +815,12 @@ window.DORO_CONTENT = {
         { name: "Doro Sauce 5x Spicy", sub: "辛さ5倍どろソース", img: "images/bottle-5x-spicy.svg", text: "About 5 times the spicy components of regular Doro, with a grainy texture like the company's early sauces. For people who want more heat.", best: "Best for: heat lovers. Try a small amount first." },
         { name: "Mala Doro Sauce", sub: "麻辣どろソース", img: "images/bottle-mala.svg", text: "Numbing heat from Sichuan pepper, with a tingling spiciness and umami.", best: "Best for: okonomiyaki, yakisoba, mapo tofu and other Chinese dishes" }
       ],
-      variantNote: "Product descriptions are based on Oliver Sauce's official product information.",
+      variantNote: "Product descriptions are based on Oliver Sauce's official product information."
     },
     ingredients: {
-      kicker: "TODO(th): 原材料と安全性",
-      title: "TODO(th): Ingredients & safety",
-      lead: "TODO(th): Fruits, vegetables, spices and vinegar are aged together. Main ingredients:",
+      kicker: "原材料と安全性",
+      title: "Ingredients & safety",
+      lead: "Fruits, vegetables, spices and vinegar are aged together. Main ingredients:",
       items: [
         { name: "Tomato", note: "Vegetable" },
         { name: "Onion", note: "Vegetable" },
@@ -697,131 +838,212 @@ window.DORO_CONTENT = {
         { name: "Halal", status: "Not confirmed – ask Oliver Sauce" },
         { name: "Vegetarian", status: "Not confirmed – ask Oliver Sauce" }
       ],
-      tbc: "TODO(th): To be confirmed with Oliver Sauce",
-      labelNote: "TODO(th): Always check the package label.",
-      labelSub: "TODO(th): This page is a prototype. Allergen and dietary information here is not final.",
-      langNote: "TODO(th): Planned languages for this info: English, 日本語, ภาษาไทย (Thai, later)."
+      tbc: "To be confirmed with Oliver Sauce",
+      labelNote: "Always check the package label.",
+      labelSub: "This page is a prototype. Allergen and dietary information here is not final.",
+      langNote: "Planned languages for this info: English, 日本語, ภาษาไทย (Thai, later)."
     },
     pairing: {
-      kicker: "TODO(th): 料理との相性",
-      title: "TODO(th): What to eat it with",
-      classicsTitle: "TODO(th): Japanese favorites",
+      kicker: "料理との相性",
+      title: "What to eat it with",
+      classicsTitle: "Japanese favorites",
       classics: [
-        { name: "TODO(th): Tonkatsu", tip: "TODO(th): Pour on top" },
-        { name: "TODO(th): Okonomiyaki", tip: "TODO(th): Brush on, with mayo" },
-        { name: "TODO(th): Curry", tip: "TODO(th): One spoonful as a hidden flavor" },
-        { name: "TODO(th): BBQ / yakiniku", tip: "TODO(th): Use as a dip" },
-        { name: "TODO(th): Grilled meat", tip: "TODO(th): A finishing sauce" }
+        { name: "Tonkatsu", tip: "Pour on top", img: "https://images.unsplash.com/photo-1496112774951-bf41010eed5e?auto=format&fit=crop&w=800&q=75" },
+        { name: "Okonomiyaki", tip: "Brush on, with mayo", img: "https://images.unsplash.com/photo-1648221825803-4e02a95bf062?auto=format&fit=crop&w=800&q=75" },
+        { name: "Curry", tip: "One spoonful as a hidden flavor", img: "https://images.unsplash.com/photo-1679279726946-a158b8bcaa23?auto=format&fit=crop&w=800&q=75" },
+        { name: "BBQ / yakiniku", tip: "Use as a dip", img: "https://images.unsplash.com/photo-1494566942107-a6e23c42d69e?auto=format&fit=crop&w=800&q=75" },
+        { name: "Grilled meat", tip: "A finishing sauce", img: "https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=75" }
       ],
       curryImg: "https://images.unsplash.com/photo-1679279726946-a158b8bcaa23?auto=format&fit=crop&w=800&q=75",
       curryAlt: "Japanese katsu curry with rice",
       curryCaption: "Official tip: one spoonful as a hidden flavor in curry.",
-      worldTitle: "TODO(th): Dishes from around the world",
-      photoWord: "TODO(th): Photo:",
+      worldTitle: "Dishes from around the world",
+      photoWord: "Photo:",
       world: [
-        { name: "Okonomiyaki", country: "Japan", img: "https://images.unsplash.com/photo-1648221825803-4e02a95bf062?auto=format&fit=crop&w=800&q=75", tip: "The classic: brush on with mayo." },
-        { name: "Moo ping (grilled pork)", country: "Thailand", img: "https://images.unsplash.com/photo-1641638148267-6b157a285fd3?auto=format&fit=crop&w=800&q=75", tip: "Brush on as a glaze while grilling." },
-        { name: "Korean fried chicken", country: "South Korea", img: "https://images.unsplash.com/photo-1795607799315-22a260f1757a?auto=format&fit=crop&w=800&q=75", tip: "Mix Doro with honey for a sweet-spicy glaze." },
-        { name: "BBQ ribs", country: "USA", img: "https://images.unsplash.com/photo-1679711246825-1f2bd51b16d0?auto=format&fit=crop&w=800&q=75", tip: "Brush on in the last minutes of grilling." },
-        { name: "Tacos al pastor", country: "Mexico", img: "https://images.unsplash.com/photo-1568257450982-f9c3c8967b94?auto=format&fit=crop&w=800&q=75", tip: "A dash on the meat filling." },
-        { name: "Fish & chips", country: "UK", img: "https://images.unsplash.com/photo-1611599538235-128e54f1250f?auto=format&fit=crop&w=800&q=75", tip: "Like malt vinegar, but thicker and spicier." },
-        { name: "Patatas bravas", country: "Spain", img: "https://images.unsplash.com/photo-1565599837634-134bc3aadce8?auto=format&fit=crop&w=800&q=75", tip: "Mix with the tomato sauce for extra depth." },
-        { name: "Samosa", country: "India", img: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=75", tip: "Try it as a dip next to chutney." }
-      ],
-      worldNote: "Pairing tips are suggestions from our team (sample content).",
-      recipesTitle: "TODO(th): 3-ingredient recipes",
-      sampleLabel: "TODO(th): Sample content",
-      ingredientsLabel: "TODO(th): Ingredients",
-      stepsLabel: "TODO(th): Steps",
-      recipes: [
         {
-          title: "TODO(th): Doro fried-egg rice",
-          time: "TODO(th): 5 min",
-          ingredients: ["TODO(th): Rice (1 bowl)", "TODO(th): Egg (1)", "TODO(th): Doro Sauce (1 tsp)"],
-          steps: ["TODO(th): Fry the egg, sunny side up.", "TODO(th): Put it on hot rice.", "TODO(th): Drizzle Doro Sauce and enjoy."]
+          name: "Okonomiyaki",
+          country: "Japan",
+          img: "https://images.unsplash.com/photo-1648221825803-4e02a95bf062?auto=format&fit=crop&w=800&q=75",
+          tip: "The classic: brush on with mayo.",
+          desc: "A savory Japanese pancake of cabbage and batter, topped with sauce, mayo and bonito flakes.",
+          ingredients: ["Okonomiyaki (homemade or ready-made)", "Doro Sauce (1 tbsp)", "Mayonnaise"],
+          steps: ["Cook the okonomiyaki until golden on both sides.", "Brush Doro Sauce over the top.", "Add a zigzag of mayo and enjoy."],
+          time: "20 min"
         },
         {
-          title: "TODO(th): Pork & cabbage stir-fry",
-          time: "TODO(th): 10 min",
-          ingredients: ["TODO(th): Sliced pork (150 g)", "TODO(th): Cabbage (1/8)", "TODO(th): Doro Sauce (1 tbsp)"],
-          steps: ["TODO(th): Stir-fry the pork until cooked.", "TODO(th): Add the cabbage and cook 2 minutes.", "TODO(th): Add Doro Sauce and mix well."]
+          name: "Moo ping (grilled pork)",
+          country: "Thailand",
+          img: "https://images.unsplash.com/photo-1641638148267-6b157a285fd3?auto=format&fit=crop&w=800&q=75",
+          tip: "Brush on as a glaze while grilling.",
+          desc: "Sweet-salty grilled pork skewers sold at Thai night markets.",
+          ingredients: ["Pork skewers (6)", "Doro Sauce (1 tbsp)", "Honey (1 tsp)"],
+          steps: ["Mix Doro Sauce and honey.", "Grill the skewers until almost cooked.", "Brush on the glaze and grill 1 more minute."],
+          time: "15 min"
         },
         {
-          title: "TODO(th): Easy sauce noodles",
-          time: "TODO(th): 12 min",
-          ingredients: ["TODO(th): Yakisoba noodles (1 pack)", "TODO(th): Frozen mixed vegetables (1 cup)", "TODO(th): Doro Sauce (1–2 tbsp)"],
-          steps: ["TODO(th): Loosen the noodles.", "TODO(th): Stir-fry them with the vegetables.", "TODO(th): Add Doro Sauce and toss."]
+          name: "Korean fried chicken",
+          country: "South Korea",
+          img: "https://images.unsplash.com/photo-1795607799315-22a260f1757a?auto=format&fit=crop&w=800&q=75",
+          tip: "Mix Doro with honey for a sweet-spicy glaze.",
+          desc: "Crispy double-fried chicken, often coated in a sweet and spicy glaze.",
+          ingredients: ["Fried chicken (300 g)", "Doro Sauce (1 tbsp)", "Honey (1 tbsp)", "Sesame seeds"],
+          steps: ["Warm Doro Sauce and honey in a pan.", "Toss the fried chicken in the glaze.", "Sprinkle sesame seeds on top."],
+          time: "10 min"
+        },
+        {
+          name: "BBQ ribs",
+          country: "USA",
+          img: "https://images.unsplash.com/photo-1679711246825-1f2bd51b16d0?auto=format&fit=crop&w=800&q=75",
+          tip: "Brush on in the last minutes of grilling.",
+          desc: "Slow-cooked pork ribs with a sticky barbecue glaze from the USA.",
+          ingredients: ["Cooked pork ribs (1 rack)", "BBQ sauce (2 tbsp)", "Doro Sauce (1 tbsp)"],
+          steps: ["Mix BBQ sauce and Doro Sauce.", "Brush it on the ribs.", "Grill or bake for 5 minutes until sticky."],
+          time: "10 min"
+        },
+        {
+          name: "Tacos al pastor",
+          country: "Mexico",
+          img: "https://images.unsplash.com/photo-1568257450982-f9c3c8967b94?auto=format&fit=crop&w=800&q=75",
+          tip: "A dash on the meat filling.",
+          desc: "Mexican street tacos with marinated pork, pineapple and onion.",
+          ingredients: ["Corn tortillas (4)", "Cooked pork (200 g)", "Doro Sauce (2 tsp)"],
+          steps: ["Warm the tortillas.", "Mix the pork with Doro Sauce in a hot pan.", "Fill the tortillas and add onion and cilantro."],
+          time: "15 min"
+        },
+        {
+          name: "Fish & chips",
+          country: "UK",
+          img: "https://images.unsplash.com/photo-1611599538235-128e54f1250f?auto=format&fit=crop&w=800&q=75",
+          tip: "Like malt vinegar, but thicker and spicier.",
+          desc: "Battered fried fish with thick chips, a British classic.",
+          ingredients: ["Fish & chips", "Doro Sauce (1 tbsp)", "Lemon"],
+          steps: ["Put Doro Sauce in a small dish.", "Squeeze lemon over the fish.", "Dip the fish and chips in the sauce."],
+          time: "5 min"
+        },
+        {
+          name: "Patatas bravas",
+          country: "Spain",
+          img: "https://images.unsplash.com/photo-1565599837634-134bc3aadce8?auto=format&fit=crop&w=800&q=75",
+          tip: "Mix with the tomato sauce for extra depth.",
+          desc: "Spanish fried potatoes with a spicy tomato sauce, served as tapas.",
+          ingredients: ["Fried potato cubes (300 g)", "Tomato sauce (3 tbsp)", "Doro Sauce (1 tbsp)"],
+          steps: ["Warm the tomato sauce in a pan.", "Stir in Doro Sauce.", "Pour over the hot potatoes."],
+          time: "10 min"
+        },
+        {
+          name: "Samosa",
+          country: "India",
+          img: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=75",
+          tip: "Try it as a dip next to chutney.",
+          desc: "Indian fried pastry filled with spiced potatoes and peas.",
+          ingredients: ["Samosas (4)", "Doro Sauce (1 tbsp)", "Yogurt (2 tbsp)"],
+          steps: ["Heat the samosas until crispy.", "Mix Doro Sauce with yogurt for a mild dip.", "Serve the dip next to the samosas."],
+          time: "10 min"
         }
       ],
-      mixTitle: "TODO(th): Mix it: Doro + another sauce",
-      ratioLabel: "TODO(th): Doro : other",
-      goodFor: "TODO(th): Good for",
-      mix: [
-        { plus: "TODO(th): Mayo", ratio: "TODO(th): 1 : 1", result: "TODO(th): Creamy & mild", use: "TODO(th): Okonomiyaki, fries, sandwiches" },
-        { plus: "TODO(th): Ketchup", ratio: "TODO(th): 1 : 2", result: "TODO(th): Sweet & tangy", use: "TODO(th): Burgers, hot dogs, omelet rice" },
-        { plus: "TODO(th): Honey", ratio: "TODO(th): 2 : 1", result: "TODO(th): Milder taste for kids", use: "TODO(th): Grilled chicken, meatballs" },
-        { plus: "TODO(th): Butter", ratio: "TODO(th): 1 tbsp + 10 g", result: "TODO(th): Rich & glossy", use: "TODO(th): Steak, sautéed mushrooms" }
+      worldNote: "Pairing tips are suggestions from our team (sample content).",
+      recipesTitle: "3-ingredient recipes",
+      sampleLabel: "Sample content",
+      ingredientsLabel: "Ingredients",
+      stepsLabel: "Steps",
+      recipes: [
+        {
+          title: "Doro fried-egg rice",
+          time: "5 min",
+          ingredients: ["Rice (1 bowl)", "Egg (1)", "Doro Sauce (1 tsp)"],
+          steps: ["Fry the egg, sunny side up.", "Put it on hot rice.", "Drizzle Doro Sauce and enjoy."],
+          img: "https://images.unsplash.com/photo-1654155291968-9e752558a268?auto=format&fit=crop&w=800&q=75",
+          desc: "A quick lunch: a runny egg and a little Doro Sauce on hot rice."
+        },
+        {
+          title: "Pork & cabbage stir-fry",
+          time: "10 min",
+          ingredients: ["Sliced pork (150 g)", "Cabbage (1/8)", "Doro Sauce (1 tbsp)"],
+          steps: ["Stir-fry the pork until cooked.", "Add the cabbage and cook 2 minutes.", "Add Doro Sauce and mix well."],
+          img: "https://images.unsplash.com/photo-1786114331672-f8c7d45ff6b7?auto=format&fit=crop&w=800&q=75",
+          desc: "Pork and vegetables stir-fried with Doro Sauce. Great with rice."
+        },
+        {
+          title: "Easy sauce noodles",
+          time: "12 min",
+          ingredients: ["Yakisoba noodles (1 pack)", "Frozen mixed vegetables (1 cup)", "Doro Sauce (1–2 tbsp)"],
+          steps: ["Loosen the noodles.", "Stir-fry them with the vegetables.", "Add Doro Sauce and toss."],
+          img: "https://images.unsplash.com/photo-1674516584901-e6d78a62f0df?auto=format&fit=crop&w=800&q=75",
+          desc: "Yakisoba-style noodles with a spicy, rich Doro flavor."
+        }
       ],
-      mixNote: "TODO(th): Sample ratios. Adjust to taste."
+      mixTitle: "Mix it: Doro + another sauce",
+      ratioLabel: "Doro : other",
+      goodFor: "Good for",
+      mix: [
+        { plus: "Mayo", ratio: "1 : 1", result: "Creamy & mild", use: "Okonomiyaki, fries, sandwiches", icon: "images/mix-mayo.svg" },
+        { plus: "Ketchup", ratio: "1 : 2", result: "Sweet & tangy", use: "Burgers, hot dogs, omelet rice", icon: "images/mix-ketchup.svg" },
+        { plus: "Honey", ratio: "2 : 1", result: "Milder taste for kids", use: "Grilled chicken, meatballs", icon: "images/mix-honey.svg" },
+        { plus: "Butter", ratio: "1 tbsp + 10 g", result: "Rich & glossy", use: "Steak, sautéed mushrooms", icon: "images/mix-butter.svg" }
+      ],
+      mixNote: "Sample ratios. Adjust to taste.",
+      cardOpen: "See recipe",
+      close: "Close",
+      modalIngredients: "Ingredients",
+      modalSteps: "Steps",
+      modalSample: "Sample recipe made by our team. Adjust to taste."
     },
     videos: {
-      kicker: "TODO(th): ショート動画",
-      title: "TODO(th): Short videos",
-      lead: "TODO(th): Quick vertical videos, made for phones.",
-      phLabel: "TODO(th): Video placeholder (9:16)",
+      kicker: "ショート動画",
+      title: "Short videos",
+      lead: "Videos about Doro Sauce from YouTube. Videos belong to their creators.",
       items: [
-        { title: "TODO(th): How to use Doro Sauce in 30 seconds", length: "TODO(th): 0:30" },
-        { title: "TODO(th): Doro Sauce burger with 3 ingredients", length: "TODO(th): 0:45" },
-        { title: "TODO(th): Regular vs 5x Spicy: taste test", length: "TODO(th): 0:40" },
-        { title: "TODO(th): Inside the Kobe factory: tanks & aging", length: "TODO(th): 1:00" }
+        { youtube: "8lB4G1R3a88", title: "Doro Sauce video (title TBC)" },
+        { youtube: "C9MGus_NzPI", title: "Beef tendon yakisoba with Doro Sauce (Japanese)" },
+        { youtube: "4_ynl9l6qUg", title: "Spicy Doro Sauce yakisoba (Japanese)" }
       ]
     },
     reviews: {
-      kicker: "TODO(th): みんなの声",
-      title: "TODO(th): What people say",
-      sampleLabel: "TODO(th): Sample reviews – not real customers",
-      dishLabel: "TODO(th): Used with",
-      outOf: "TODO(th): out of 5",
+      kicker: "みんなの声",
+      title: "What people say",
+      sampleLabel: "Sample reviews – not real customers",
+      dishLabel: "Used with",
+      outOf: "out of 5",
       items: [
-        { name: "Emma", country: "TODO(th): United States", code: "US", rating: 5, dish: "TODO(th): Burger", comment: "TODO(th): I mixed it with mayo for my burger. Rich, a little smoky, and not too sweet." },
-        { name: "Narin", country: "TODO(th): Thailand", code: "TH", rating: 4, dish: "TODO(th): Fried rice", comment: "TODO(th): A little on fried rice gives great depth. The 5x Spicy is perfect for me." },
-        { name: "Lukas", country: "TODO(th): Germany", code: "DE", rating: 4, dish: "TODO(th): Sausages", comment: "TODO(th): Like a thick Worcestershire with more kick. Great with bratwurst." },
-        { name: "Ana", country: "TODO(th): Brazil", code: "BR", rating: 5, dish: "TODO(th): Steak", comment: "TODO(th): Just a few drops on steak. My whole family liked it." }
+        { name: "Emma", country: "United States", code: "US", rating: 5, dish: "Burger", comment: "I mixed it with mayo for my burger. Rich, a little smoky, and not too sweet." },
+        { name: "Narin", country: "Thailand", code: "TH", rating: 4, dish: "Fried rice", comment: "A little on fried rice gives great depth. The 5x Spicy is perfect for me." },
+        { name: "Lukas", country: "Germany", code: "DE", rating: 4, dish: "Sausages", comment: "Like a thick Worcestershire with more kick. Great with bratwurst." },
+        { name: "Ana", country: "Brazil", code: "BR", rating: 5, dish: "Steak", comment: "Just a few drops on steak. My whole family liked it." }
       ],
-      moreBtn: "TODO(th): See more reviews on Sekai no Hitosaji",
+      moreBtn: "See more reviews on Sekai no Hitosaji",
       moreUrl: "https://www.oliversauce.com/sekai-hitosaji"
     },
     buy: {
-      kicker: "TODO(th): 購入方法",
-      title: "TODO(th): Where to buy",
-      shopTitle: "TODO(th): Official online shop",
+      kicker: "購入方法",
+      title: "Where to buy",
+      shopTitle: "Official online shop",
       shopText: "Buy directly from Oliver Sauce. Single-use 8 g packets (18 per box) are also sold there – good if a bottle is too big to finish.",
-      shopBtn: "TODO(th): Open the official shop",
-      shippingNote: "TODO(th): Overseas shipping: to be confirmed.",
-      finderTitle: "TODO(th): Find a store near you",
-      finderLabel: "TODO(th): City or area",
-      finderPlaceholder: "TODO(th): e.g. Kobe, Osaka, Bangkok",
-      finderBtn: "TODO(th): Search",
-      finderMsg: "TODO(th): Search does not work in this prototype. Showing sample stores.",
-      sampleList: "TODO(th): Sample list",
+      shopBtn: "Open the official shop",
+      shippingNote: "Overseas shipping: to be confirmed.",
+      finderTitle: "Find a store near you",
+      finderLabel: "City or area",
+      finderPlaceholder: "e.g. Kobe, Osaka, Bangkok",
+      finderBtn: "Search",
+      finderMsg: "Search does not work in this prototype. Showing sample stores.",
+      sampleList: "Sample list",
       stores: [
-        { name: "TODO(th): Sample Supermarket A", area: "TODO(th): Kobe, Hyogo", type: "TODO(th): Supermarket" },
-        { name: "TODO(th): Sample Gift Shop B", area: "TODO(th): Kobe, Hyogo", type: "TODO(th): Souvenir shop" },
-        { name: "TODO(th): Sample Airport Shop C", area: "TODO(th): Osaka (Kansai Airport)", type: "TODO(th): Airport shop" },
-        { name: "TODO(th): Sample Asian Grocery D", area: "TODO(th): Bangkok, Thailand", type: "TODO(th): Overseas (TBC)" }
+        { name: "Sample Supermarket A", area: "Kobe, Hyogo", type: "Supermarket" },
+        { name: "Sample Gift Shop B", area: "Kobe, Hyogo", type: "Souvenir shop" },
+        { name: "Sample Airport Shop C", area: "Osaka (Kansai Airport)", type: "Airport shop" },
+        { name: "Sample Asian Grocery D", area: "Bangkok, Thailand", type: "Overseas (TBC)" }
       ],
-      eventTitle: "TODO(th): Tasting event",
-      eventSample: "TODO(th): Sample event data",
-      eventDate: "TODO(th): Sat, 20 March 2027 · 11:00–15:00",
-      eventPlace: "TODO(th): Kobe (venue TBC)",
-      eventCall: "TODO(th): Join with your family!",
-      eventText: "TODO(th): Try Regular and 5x Spicy, plus a honey mix for kids."
+      eventTitle: "Tasting event",
+      eventSample: "Sample event data",
+      eventDate: "Sat, 20 March 2027 · 11:00–15:00",
+      eventPlace: "Kobe (venue TBC)",
+      eventCall: "Join with your family!",
+      eventText: "Try Regular and 5x Spicy, plus a honey mix for kids."
     },
     footer: {
-      line1: "TODO(th): Doro Sauce prototype · CEP @ Shibaura Institute of Technology × Oliver Sauce",
-      line2: "Student project. Not the official Oliver Sauce website. Food photos are free photos from Unsplash; bottle and tank pictures are illustrations made for this prototype. Videos, reviews and store data are placeholders.",
+      line1: "Doro Sauce prototype · CEP @ Shibaura Institute of Technology × Oliver Sauce",
+      line2: "Student project. Not the official Oliver Sauce website. Food photos are free photos from Unsplash; bottle and tank pictures are illustrations made for this prototype. Reviews and store data are placeholders.",
       creditsTitle: "Photo credits",
-      creditsNote: "Food photos are free to use under the Unsplash License.",
+      creditsNote: "Food photos are free to use under the Unsplash License. Videos are embedded from YouTube and belong to their creators.",
       credits: [
         { what: "Katsu curry", by: "Photo by Xavier Chng on Unsplash", url: "https://unsplash.com/photos/hEeA50ZHo4o" },
         { what: "Okonomiyaki", by: "Photo by Roméo A. on Unsplash", url: "https://unsplash.com/photos/LcIqgBlYxGU" },
@@ -832,6 +1054,12 @@ window.DORO_CONTENT = {
         { what: "Fish & chips", by: "Photo by Davey Gravy on Unsplash", url: "https://unsplash.com/photos/YpQGo0QTshE" },
         { what: "Patatas bravas", by: "Photo by Nacho Carretero Molero on Unsplash", url: "https://unsplash.com/photos/vzIgmhbEN9w" },
         { what: "Samosa", by: "Photo by kabir cheema on Unsplash", url: "https://unsplash.com/photos/8T9AVksyt7s" },
+        { what: "Tonkatsu", by: "Photo by charlesdeluvio on Unsplash", url: "https://unsplash.com/photos/BYgDxSJBqJw" },
+        { what: "Yakiniku", by: "Photo by Prastika Herlianti on Unsplash", url: "https://unsplash.com/photos/9Fe-okueDQQ" },
+        { what: "Grilled steak", by: "Photo by Tim Toomey on Unsplash", url: "https://unsplash.com/photos/pe9dvM1rQkM" },
+        { what: "Fried-egg rice", by: "Photo by fariz albar on Unsplash", url: "https://unsplash.com/photos/c00mHdiHsgQ" },
+        { what: "Stir-fry", by: "Photo by tommao wang on Unsplash", url: "https://unsplash.com/photos/FYRbiNl3kCU" },
+        { what: "Sauce noodles", by: "Photo by Kawê Rodrigues on Unsplash", url: "https://unsplash.com/photos/zYi4wOI6zyo" },
         { what: "Bottle and tank pictures", by: "Original illustrations made for this prototype", url: "", noUrl: true }
       ]
     }
