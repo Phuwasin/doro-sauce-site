@@ -44,7 +44,9 @@ window.DORO_CONTENT = {
       fact1: "Made in Kobe since 1923",
       fact2: "Long-aged",
       fact3: "Thick & spicy",
-      photo: "Photo: Doro Sauce bottle"
+      photo: "Photo: Doro Sauce bottle",
+      img: "images/bottle-regular.jpg",
+      alt: "A bottle of Oliver Doro Sauce"
     },
 
     about: {
@@ -54,10 +56,13 @@ window.DORO_CONTENT = {
       timeline: [
         { year: "1923", title: "Founded in Kobe", text: "The company starts making sauce in Kobe." },
         { year: "1948", title: "Japan's first tonkatsu sauce", text: "Oliver Sauce creates a thick sauce for tonkatsu (breaded pork cutlet), the first of its kind in Japan." },
-        { year: "Year TBC", title: "Doro Sauce is born", text: "The thick layer from the bottom of the Worcestershire sauce tanks becomes a new product." },
-        { year: "Today", title: "From Kobe to the world", text: "A local favorite for okonomiyaki and yakisoba, now being introduced to people overseas." }
+        { year: "1968", title: "Okonomiyaki sauce for homes", text: "A home-use okonomiyaki sauce follows, and the company makes richer, thicker sauces." },
+        { year: "1993", title: "Doro Sauce goes on sale", text: "The thick sediment from the sauce tanks was first given to restaurant customers. It became popular for its strong umami and spice, and Doro Sauce for homes went on sale in 1993." },
+        { year: "Today", title: "From Kobe to the world", text: "Loved mainly in the Kansai area. In 2025 single-use 8 g packets were added, and October 6 is \"Doro Sauce Day\"." }
       ],
-      photo: "Photo: Oliver Sauce factory in Kobe"
+      photo: "Photo: Oliver Sauce factory in Kobe",
+      img: "images/factory.jpg",
+      alt: "The Oliver Sauce factory building"
     },
 
     what: {
@@ -68,10 +73,15 @@ window.DORO_CONTENT = {
       nameTitle: "The name: “doro” means “mud”",
       nameRomaji: "doro = mud",
       steps: [
-        { n: "1", title: "Aged in tanks", text: "To make Worcestershire sauce, fruits, vegetables and spices are aged together in large tanks." },
-        { n: "2", title: "A thick layer sinks", text: "A thick, rich sediment settles at the bottom. For a long time, it was thrown away." },
-        { n: "3", title: "Turned into “Doro”", text: "Oliver Sauce made this layer into a product and named it after its mud-like look: Doro." }
+        { n: "1", title: "Collect the ingredients", text: "Vegetables, fruits and spices are gathered and put into the cooking vats." },
+        { n: "2", title: "Heat and stir", text: "Everything is heated while it is stirred." },
+        { n: "3", title: "Let it settle", text: "The sauce rests in large outdoor tanks, and a thick sediment sinks to the bottom." },
+        { n: "4", title: "The sediment becomes Doro", text: "The top part becomes Worcestershire sauce. The sediment (\"doro\") at the bottom is aged for a long time." },
+        { n: "5", title: "Adjust the taste", text: "The flavor is adjusted so every bottle tastes the same." }
       ],
+      processImg: "images/process-5-steps.jpg",
+      processAlt: "Five steps of making Doro Sauce, from ingredients to aging the sediment",
+      processCaption: "How Doro Sauce is made (illustration: Oliver Sauce)",
       featuresTitle: "Three key features",
       featThick: "Thick texture",
       featThickText: "It clings to food instead of running off.",
@@ -109,19 +119,13 @@ window.DORO_CONTENT = {
         { know: "Steak sauce", text: "Tangy and savory like steak sauce, with a stronger peppery finish." },
         { know: "Tonkatsu sauce", text: "Same family, but darker and spicier. A little goes a long way." }
       ],
-      variantsTitle: "Two kinds",
-      heatLabel: "Heat",
-      regularName: "Doro Sauce (Regular)",
-      regularSub: "どろソース",
-      regularText: "The original. Spicy and rich, good for everyday cooking.",
-      regularHeat: 3,
-      regularPhoto: "Photo: Regular bottle",
-      spicyName: "Doro Sauce 5x Spicy",
-      spicySub: "辛さ5倍",
-      spicyText: "For people who love heat. Try a small amount first.",
-      spicyHeat: 5,
-      spicyPhoto: "Photo: 5x Spicy bottle",
-      variantNote: "Heat levels are for illustration only (TBC)."
+      variantsTitle: "Three kinds",
+      variants: [
+        { name: "Doro Sauce (Regular)", sub: "どろソース", img: "images/bottle-regular.jpg", text: "A spicy all-purpose seasoning with sharp heat and rich umami. Add a little to other sauces, or use it as a hidden flavor in curry.", best: "Best for: everyday cooking, curry, fried food" },
+        { name: "Doro Sauce 5x Spicy", sub: "辛さ5倍どろソース", img: "images/bottle-5x-spicy.jpg", text: "About 5 times the spicy components of regular Doro, with a grainy texture like the company's early sauces. For people who want more heat.", best: "Best for: heat lovers. Try a small amount first." },
+        { name: "Mala Doro Sauce", sub: "麻辣どろソース", img: "images/bottle-mala.jpg", text: "Numbing heat from Sichuan pepper, with a tingling spiciness and umami.", best: "Best for: okonomiyaki, yakisoba, mapo tofu and other Chinese dishes" }
+      ],
+      variantNote: "Product descriptions are based on Oliver Sauce's official product information.",
     },
 
     ingredients: {
@@ -133,16 +137,17 @@ window.DORO_CONTENT = {
         { name: "Onion", note: "Vegetable" },
         { name: "Apple", note: "Fruit" },
         { name: "Spices", note: "Heat & aroma" },
-        { name: "Vinegar", note: "Tang" }
+        { name: "Vinegar", note: "Tang" },
+        { name: "Sugar & salt", note: "Taste" }
       ],
-      fullListNote: "Full ingredient list: to be confirmed with Oliver Sauce.",
+      fullListNote: "Full list (Doro Sauce 360 g, as shown by a retailer): vegetables and fruits (tomato, onion, apple, others), sugar, brewed vinegar, salt, protein hydrolysate, spices, yeast extract, thickener (modified starch, tamarind), caramel color, seasoning (amino acids). Salt: 7.1 g per 100 g, so a little goes a long way.",
       allergenTitle: "Allergens & dietary info",
       allergens: [
-        { name: "Wheat" },
-        { name: "Soy" },
-        { name: "Apple" },
-        { name: "Halal?" },
-        { name: "Vegetarian?" }
+        { name: "Wheat", status: "Contains" },
+        { name: "Soy", status: "Contains" },
+        { name: "Apple", status: "Contains" },
+        { name: "Halal", status: "Not confirmed – ask Oliver Sauce" },
+        { name: "Vegetarian", status: "Not confirmed – ask Oliver Sauce" }
       ],
       tbc: "To be confirmed with Oliver Sauce",
       labelNote: "Always check the package label.",
@@ -161,16 +166,22 @@ window.DORO_CONTENT = {
         { name: "BBQ / yakiniku", tip: "Use as a dip" },
         { name: "Grilled meat", tip: "A finishing sauce" }
       ],
+      curryImg: "images/doro-on-curry.jpg",
+      curryAlt: "Doro Sauce poured over Japanese curry rice",
+      curryCaption: "Official tip: one spoonful as a hidden flavor in curry.",
       worldTitle: "Dishes from around the world",
       photoWord: "Photo:",
       world: [
-        { name: "Burger", tip: "Mix into the patty or spread on the bun." },
-        { name: "Steak", tip: "A few drops just before eating." },
-        { name: "Hot dog", tip: "Instead of, or together with, mustard." },
-        { name: "Tacos", tip: "A dash on the meat filling." },
-        { name: "Grilled vegetables", tip: "Brush on in the last minute." },
-        { name: "Fried rice", tip: "A little at the end for deeper flavor." }
+        { name: "Okonomiyaki", country: "Japan", img: "images/dish-okonomiyaki.jpg", tip: "The classic: brush on with mayo." },
+        { name: "Moo tod (fried pork)", country: "Thailand", img: "images/dish-thai-fried-pork.jpg", tip: "Use as a dip instead of chili sauce." },
+        { name: "Korean fried chicken", country: "South Korea", img: "images/dish-korean-fried-chicken.jpg", tip: "Mix Doro with honey for a sweet-spicy glaze." },
+        { name: "BBQ ribs", country: "USA", img: "images/dish-bbq-ribs.jpg", tip: "Brush on in the last minutes of grilling." },
+        { name: "Tacos al pastor", country: "Mexico", img: "images/dish-tacos-al-pastor.jpg", tip: "A dash on the meat filling." },
+        { name: "Fish & chips", country: "UK", img: "images/dish-fish-and-chips.jpg", tip: "Like malt vinegar, but thicker and spicier." },
+        { name: "Patatas bravas", country: "Spain", img: "images/dish-patatas-bravas.jpg", tip: "Mix with the tomato sauce for extra depth." },
+        { name: "Samosa", country: "India", img: "images/dish-samosa.jpg", tip: "Try it as a dip next to chutney." }
       ],
+      worldNote: "Pairing tips are suggestions from our team (sample content).",
       recipesTitle: "3-ingredient recipes",
       sampleLabel: "Sample content",
       ingredientsLabel: "Ingredients",
@@ -240,7 +251,7 @@ window.DORO_CONTENT = {
       kicker: "購入方法",
       title: "Where to buy",
       shopTitle: "Official online shop",
-      shopText: "Buy directly from Oliver Sauce.",
+      shopText: "Buy directly from Oliver Sauce. Single-use 8 g packets (18 per box) are also sold there – good if a bottle is too big to finish.",
       shopBtn: "Open the official shop",
       shippingNote: "Overseas shipping: to be confirmed.",
       finderTitle: "Find a store near you",
@@ -265,7 +276,20 @@ window.DORO_CONTENT = {
 
     footer: {
       line1: "Doro Sauce prototype · CEP @ Shibaura Institute of Technology × Oliver Sauce",
-      line2: "Student project. Not the official Oliver Sauce website. All photos, videos, reviews and data are placeholders."
+      line2: "Student project. Not the official Oliver Sauce website. Photos come from Oliver Sauce and other websites (see Photo credits) and are used only for this prototype; permission is still to be confirmed. Videos, reviews and store data are placeholders.",
+      creditsTitle: "Photo credits",
+      creditsNote: "Photos belong to their owners. Used only for this non-commercial student prototype.",
+      credits: [
+        { what: "Doro Sauce bottles, factory, aging tanks, spices, production steps, curry photo", by: "Oliver Sauce (oliversauce.com)", url: "https://www.oliversauce.com/products/257/" },
+        { what: "Okonomiyaki", by: "cookandfeel.com", url: "https://cookandfeel.com/okonomiyaki/" },
+        { what: "Thai fried pork", by: "Simply Suwanee / hungryinthailand.com", url: "https://hungryinthailand.com/thai-fried-pork-recipe/" },
+        { what: "Korean fried chicken", by: "purefoodsthailand.com", url: "https://purefoodsthailand.com/content/10716/korean-fried-chicken/" },
+        { what: "BBQ ribs", by: "foodireland.com", url: "https://www.foodireland.com/recipes/sticky-bbq-spare-ribs/" },
+        { what: "Tacos al pastor", by: "itsonly.recipes", url: "https://itsonly.recipes/view/mexican-tacos-al-pastor" },
+        { what: "Fish & chips", by: "Facebook group post (Branston)", url: "https://www.facebook.com/groups/branston/posts/4122489917974270/" },
+        { what: "Patatas bravas", by: "Fed by Sab", url: "https://fedbysab.com/tag/spanish/" },
+        { what: "Samosa", by: "finedininglovers.com", url: "https://www.finedininglovers.com/explore/recipes/vegetable-samosa" }
+      ]
     }
   },
 
@@ -294,7 +318,9 @@ window.DORO_CONTENT = {
       fact1: "1923年創業・神戸",
       fact2: "長期熟成",
       fact3: "濃厚でスパイシー",
-      photo: "写真：どろソースのボトル"
+      photo: "写真：どろソースのボトル",
+      img: "images/bottle-regular.jpg",
+      alt: "オリバーどろソースのボトル"
     },
 
     about: {
@@ -304,10 +330,13 @@ window.DORO_CONTENT = {
       timeline: [
         { year: "1923", title: "神戸で創業", text: "神戸でソースづくりを始めます。" },
         { year: "1948", title: "日本初のとんかつソース", text: "とんかつに合う濃厚なソースを開発。日本で初めてのとんかつソースです。" },
-        { year: "年：要確認", title: "どろソース誕生", text: "ウスターソースのタンクの底にたまる濃い部分を、新しい商品にしました。" },
-        { year: "現在", title: "神戸から世界へ", text: "お好み焼きや焼きそばの定番として地元で愛され、海外にも紹介されています。" }
+        { year: "1968", title: "家庭用お好み焼きソース", text: "家庭用お好み焼きソースを発売し、より濃厚なソースづくりへ。" },
+        { year: "1993", title: "どろソース発売", text: "タンクの底にたまる濃い沈殿物は、最初は取引先の飲食店に配られていました。旨味と辛さが評判になり、1993年に家庭用どろソースが発売されました。" },
+        { year: "現在", title: "神戸から世界へ", text: "関西を中心に愛されています。2025年には1回使い切りの8g小袋も登場。10月6日は「どろソースの日」です。" }
       ],
-      photo: "写真：神戸の工場"
+      photo: "写真：神戸の工場",
+      img: "images/factory.jpg",
+      alt: "オリバーソースの工場"
     },
 
     what: {
@@ -318,10 +347,15 @@ window.DORO_CONTENT = {
       nameTitle: "名前の由来：「どろ」＝泥",
       nameRomaji: "doro = mud（泥）",
       steps: [
-        { n: "1", title: "タンクで熟成", text: "ウスターソースをつくるとき、果物・野菜・香辛料を大きなタンクで一緒に熟成させます。" },
-        { n: "2", title: "底に沈む濃い部分", text: "タンクの底には濃厚な沈殿がたまります。以前は捨てられていました。" },
-        { n: "3", title: "「どろ」として商品に", text: "オリバーソースはこの部分を商品にし、泥のような見た目から「どろ」と名付けました。" }
+        { n: "1", title: "原料を集める", text: "原料となる野菜・果実・スパイスなどを集めて、釜に入れます。" },
+        { n: "2", title: "かき混ぜながら加熱", text: "かき混ぜながら加熱します。" },
+        { n: "3", title: "タンクで沈殿", text: "屋外の大きなタンクで寝かせ、濃い沈殿物を底に沈めます。" },
+        { n: "4", title: "沈殿物が「どろ」に", text: "上の部分はウスターソースに。底にたまった沈殿物（どろ）を長期熟成させます。" },
+        { n: "5", title: "味を整える", text: "味が均一になるように調整します。" }
       ],
+      processImg: "images/process-5-steps.jpg",
+      processAlt: "原料から沈殿物の熟成まで、どろソースができる5つの工程",
+      processCaption: "どろソースのつくり方（図：オリバーソース）",
       featuresTitle: "3つの特徴",
       featThick: "とろっと濃厚",
       featThickText: "料理によくからみ、流れ落ちにくい。",
@@ -357,19 +391,13 @@ window.DORO_CONTENT = {
         { know: "ステーキソース", text: "ステーキソースのような酸味とうま味に、強めのピリッとした後味。" },
         { know: "とんかつソース", text: "同じ仲間ですが、色が濃く辛口。少量でしっかり効きます。" }
       ],
-      variantsTitle: "2つの種類",
-      heatLabel: "辛さ",
-      regularName: "どろソース（レギュラー）",
-      regularSub: "Doro Sauce",
-      regularText: "定番の味。スパイシーで濃厚、毎日の料理に。",
-      regularHeat: 3,
-      regularPhoto: "写真：レギュラーのボトル",
-      spicyName: "どろソース 辛さ5倍",
-      spicySub: "5x Spicy",
-      spicyText: "辛いもの好きの方に。まずは少量からどうぞ。",
-      spicyHeat: 5,
-      spicyPhoto: "写真：辛さ5倍のボトル",
-      variantNote: "辛さの表示はイメージです（要確認）。"
+      variantsTitle: "3つの種類",
+      variants: [
+        { name: "どろソース（レギュラー）", sub: "Doro Sauce", img: "images/bottle-regular.jpg", text: "鋭い辛味と濃厚な旨味が特徴の辛口万能調味料。ソースのちょい足しや、カレーの隠し味に。", best: "おすすめ：毎日の料理、カレー、揚げ物" },
+        { name: "辛さ5倍どろソース", sub: "5x Spicy", img: "images/bottle-5x-spicy.jpg", text: "辛み成分がどろソースの約5倍。香辛料にこだわり、創業当時のようなザラザラした食感に仕上げました。", best: "おすすめ：辛いもの好きの方に。まずは少量から。" },
+        { name: "麻辣どろソース", sub: "Mala", img: "images/bottle-mala.jpg", text: "四川山椒を使った、舌がヒリヒリしびれる辛さと旨さが特徴。", best: "おすすめ：お好み焼き、焼きそば、麻婆豆腐などの中華料理" }
+      ],
+      variantNote: "商品説明はオリバーソースの公式商品情報をもとにしています。",
     },
 
     ingredients: {
@@ -381,16 +409,17 @@ window.DORO_CONTENT = {
         { name: "玉ねぎ", note: "野菜" },
         { name: "りんご", note: "果物" },
         { name: "香辛料", note: "辛さと香り" },
-        { name: "酢", note: "酸味" }
+        { name: "醸造酢", note: "酸味" },
+        { name: "砂糖・食塩", note: "味つけ" }
       ],
-      fullListNote: "全原材料：オリバーソースに確認予定。",
-      allergenTitle: "アレルゲン・食事制限の情報",
+      fullListNote: "原材料（どろソース360g、販売店の表示より）：野菜・果実（トマト、たまねぎ、りんご、その他）、砂糖、醸造酢、食塩、たん白加水分解物、香辛料、酵母エキス、増粘剤（加工でん粉、タマリンド）、カラメル色素、調味料（アミノ酸等）。食塩相当量は100gあたり7.1g。少量で十分な味になります。",
+      allergenTitle: "アレルギー・食事制限の情報",
       allergens: [
-        { name: "小麦" },
-        { name: "大豆" },
-        { name: "りんご" },
-        { name: "ハラール？" },
-        { name: "ベジタリアン？" }
+        { name: "小麦", status: "含む" },
+        { name: "大豆", status: "含む" },
+        { name: "りんご", status: "含む" },
+        { name: "ハラール", status: "未確認：オリバーソースに確認予定" },
+        { name: "ベジタリアン", status: "未確認：オリバーソースに確認予定" }
       ],
       tbc: "オリバーソースに確認予定",
       labelNote: "必ず商品パッケージの表示をご確認ください。",
@@ -409,16 +438,22 @@ window.DORO_CONTENT = {
         { name: "バーベキュー・焼肉", tip: "つけだれに" },
         { name: "肉料理", tip: "仕上げのソースに" }
       ],
+      curryImg: "images/doro-on-curry.jpg",
+      curryAlt: "カレーライスにかけたどろソース",
+      curryCaption: "公式おすすめ：カレーの隠し味にひとさじ。",
       worldTitle: "世界の料理にも",
       photoWord: "写真：",
       world: [
-        { name: "ハンバーガー", tip: "パティに混ぜる、またはバンズに塗る。" },
-        { name: "ステーキ", tip: "食べる直前に数滴。" },
-        { name: "ホットドッグ", tip: "マスタードの代わりに、または一緒に。" },
-        { name: "タコス", tip: "具の肉に少し。" },
-        { name: "焼き野菜", tip: "焼き上がりの直前に塗る。" },
-        { name: "チャーハン", tip: "仕上げに少し加えてコクを。" }
+        { name: "お好み焼き", country: "日本", img: "images/dish-okonomiyaki.jpg", tip: "定番。マヨネーズと一緒に塗って。" },
+        { name: "ムートート（揚げ豚）", country: "タイ", img: "images/dish-thai-fried-pork.jpg", tip: "チリソースの代わりにつけだれに。" },
+        { name: "ヤンニョムチキン", country: "韓国", img: "images/dish-korean-fried-chicken.jpg", tip: "はちみつと混ぜて甘辛いたれに。" },
+        { name: "BBQリブ", country: "アメリカ", img: "images/dish-bbq-ribs.jpg", tip: "焼き上がりの数分前に塗って。" },
+        { name: "タコス・アル・パストール", country: "メキシコ", img: "images/dish-tacos-al-pastor.jpg", tip: "具の肉に少しかけて。" },
+        { name: "フィッシュ＆チップス", country: "イギリス", img: "images/dish-fish-and-chips.jpg", tip: "モルトビネガーのように。より濃厚でスパイシー。" },
+        { name: "パタタス・ブラバス", country: "スペイン", img: "images/dish-patatas-bravas.jpg", tip: "トマトソースに混ぜてコクをプラス。" },
+        { name: "サモサ", country: "インド", img: "images/dish-samosa.jpg", tip: "チャツネの横にディップとして。" }
       ],
+      worldNote: "組み合わせのヒントはチームからの提案です（サンプル）。",
       recipesTitle: "3つの材料でできるレシピ",
       sampleLabel: "サンプル内容",
       ingredientsLabel: "材料",
@@ -488,7 +523,7 @@ window.DORO_CONTENT = {
       kicker: "WHERE TO BUY",
       title: "購入方法",
       shopTitle: "公式オンラインショップ",
-      shopText: "オリバーソースから直接購入できます。",
+      shopText: "オリバーソースから直接購入できます。1回使い切りの8g小袋（18袋入り）もあり、ボトルを使い切れない方におすすめです。",
       shopBtn: "公式ショップを開く",
       shippingNote: "海外発送：確認中。",
       finderTitle: "近くのお店を探す",
@@ -513,7 +548,20 @@ window.DORO_CONTENT = {
 
     footer: {
       line1: "どろソース プロトタイプ・芝浦工業大学 CEP × オリバーソース",
-      line2: "学生によるプロジェクトです。オリバーソースの公式サイトではありません。写真・動画・レビュー・データはすべて仮のものです。"
+      line2: "学生によるプロジェクトです。オリバーソースの公式サイトではありません。写真はオリバーソースや他のサイトのもので（写真クレジット参照）、このプロトタイプのためだけに使用しています（使用許可は確認中）。動画・レビュー・店舗データは仮のものです。",
+      creditsTitle: "写真クレジット",
+      creditsNote: "写真の著作権は各所有者に帰属します。非営利の学生プロトタイプのためだけに使用しています。",
+      credits: [
+        { what: "Doro Sauce bottles, factory, aging tanks, spices, production steps, curry photo", by: "Oliver Sauce (oliversauce.com)", url: "https://www.oliversauce.com/products/257/" },
+        { what: "Okonomiyaki", by: "cookandfeel.com", url: "https://cookandfeel.com/okonomiyaki/" },
+        { what: "Thai fried pork", by: "Simply Suwanee / hungryinthailand.com", url: "https://hungryinthailand.com/thai-fried-pork-recipe/" },
+        { what: "Korean fried chicken", by: "purefoodsthailand.com", url: "https://purefoodsthailand.com/content/10716/korean-fried-chicken/" },
+        { what: "BBQ ribs", by: "foodireland.com", url: "https://www.foodireland.com/recipes/sticky-bbq-spare-ribs/" },
+        { what: "Tacos al pastor", by: "itsonly.recipes", url: "https://itsonly.recipes/view/mexican-tacos-al-pastor" },
+        { what: "Fish & chips", by: "Facebook group post (Branston)", url: "https://www.facebook.com/groups/branston/posts/4122489917974270/" },
+        { what: "Patatas bravas", by: "Fed by Sab", url: "https://fedbysab.com/tag/spanish/" },
+        { what: "Samosa", by: "finedininglovers.com", url: "https://www.finedininglovers.com/explore/recipes/vegetable-samosa" }
+      ]
     }
   },
 
@@ -547,19 +595,24 @@ window.DORO_CONTENT = {
       fact1: "TODO(th): Made in Kobe since 1923",
       fact2: "TODO(th): Long-aged",
       fact3: "TODO(th): Thick & spicy",
-      photo: "TODO(th): Photo: Doro Sauce bottle"
+      photo: "Photo: Doro Sauce bottle",
+      img: "images/bottle-regular.jpg",
+      alt: "A bottle of Oliver Doro Sauce"
     },
     about: {
       kicker: "TODO(th): オリバーソースについて",
       title: "TODO(th): A Kobe sauce maker for over 100 years",
       lead: "TODO(th): Oliver Sauce has made sauces in Kobe since 1923. Kobe is a port city with a long history of Western-style food, and sauce is part of everyday cooking here.",
       timeline: [
-        { year: "1923", title: "TODO(th): Founded in Kobe", text: "TODO(th): The company starts making sauce in Kobe." },
-        { year: "1948", title: "TODO(th): Japan's first tonkatsu sauce", text: "TODO(th): Oliver Sauce creates a thick sauce for tonkatsu (breaded pork cutlet), the first of its kind in Japan." },
-        { year: "TODO(th): Year TBC", title: "TODO(th): Doro Sauce is born", text: "TODO(th): The thick layer from the bottom of the Worcestershire sauce tanks becomes a new product." },
-        { year: "TODO(th): Today", title: "TODO(th): From Kobe to the world", text: "TODO(th): A local favorite for okonomiyaki and yakisoba, now being introduced to people overseas." }
+        { year: "1923", title: "Founded in Kobe", text: "The company starts making sauce in Kobe." },
+        { year: "1948", title: "Japan's first tonkatsu sauce", text: "Oliver Sauce creates a thick sauce for tonkatsu (breaded pork cutlet), the first of its kind in Japan." },
+        { year: "1968", title: "Okonomiyaki sauce for homes", text: "A home-use okonomiyaki sauce follows, and the company makes richer, thicker sauces." },
+        { year: "1993", title: "Doro Sauce goes on sale", text: "The thick sediment from the sauce tanks was first given to restaurant customers. It became popular for its strong umami and spice, and Doro Sauce for homes went on sale in 1993." },
+        { year: "Today", title: "From Kobe to the world", text: "Loved mainly in the Kansai area. In 2025 single-use 8 g packets were added, and October 6 is \"Doro Sauce Day\"." }
       ],
-      photo: "TODO(th): Photo: Oliver Sauce factory in Kobe"
+      photo: "Photo: Oliver Sauce factory in Kobe",
+      img: "images/factory.jpg",
+      alt: "The Oliver Sauce factory building"
     },
     what: {
       kicker: "TODO(th): どろソースとは？",
@@ -569,10 +622,15 @@ window.DORO_CONTENT = {
       nameTitle: "TODO(th): The name: “doro” means “mud”",
       nameRomaji: "TODO(th): doro = mud",
       steps: [
-        { n: "1", title: "TODO(th): Aged in tanks", text: "TODO(th): To make Worcestershire sauce, fruits, vegetables and spices are aged together in large tanks." },
-        { n: "2", title: "TODO(th): A thick layer sinks", text: "TODO(th): A thick, rich sediment settles at the bottom. For a long time, it was thrown away." },
-        { n: "3", title: "TODO(th): Turned into “Doro”", text: "TODO(th): Oliver Sauce made this layer into a product and named it after its mud-like look: Doro." }
+        { n: "1", title: "Collect the ingredients", text: "Vegetables, fruits and spices are gathered and put into the cooking vats." },
+        { n: "2", title: "Heat and stir", text: "Everything is heated while it is stirred." },
+        { n: "3", title: "Let it settle", text: "The sauce rests in large outdoor tanks, and a thick sediment sinks to the bottom." },
+        { n: "4", title: "The sediment becomes Doro", text: "The top part becomes Worcestershire sauce. The sediment (\"doro\") at the bottom is aged for a long time." },
+        { n: "5", title: "Adjust the taste", text: "The flavor is adjusted so every bottle tastes the same." }
       ],
+      processImg: "images/process-5-steps.jpg",
+      processAlt: "Five steps of making Doro Sauce, from ingredients to aging the sediment",
+      processCaption: "How Doro Sauce is made (illustration: Oliver Sauce)",
       featuresTitle: "TODO(th): Three key features",
       featThick: "TODO(th): Thick texture",
       featThickText: "TODO(th): It clings to food instead of running off.",
@@ -608,39 +666,34 @@ window.DORO_CONTENT = {
         { know: "TODO(th): Steak sauce", text: "TODO(th): Tangy and savory like steak sauce, with a stronger peppery finish." },
         { know: "TODO(th): Tonkatsu sauce", text: "TODO(th): Same family, but darker and spicier. A little goes a long way." }
       ],
-      variantsTitle: "TODO(th): Two kinds",
-      heatLabel: "TODO(th): Heat",
-      regularName: "TODO(th): Doro Sauce (Regular)",
-      regularSub: "TODO(th): どろソース",
-      regularText: "TODO(th): The original. Spicy and rich, good for everyday cooking.",
-      regularHeat: 3,
-      regularPhoto: "TODO(th): Photo: Regular bottle",
-      spicyName: "TODO(th): Doro Sauce 5x Spicy",
-      spicySub: "TODO(th): 辛さ5倍",
-      spicyText: "TODO(th): For people who love heat. Try a small amount first.",
-      spicyHeat: 5,
-      spicyPhoto: "TODO(th): Photo: 5x Spicy bottle",
-      variantNote: "TODO(th): Heat levels are for illustration only (TBC)."
+      variantsTitle: "Three kinds",
+      variants: [
+        { name: "Doro Sauce (Regular)", sub: "どろソース", img: "images/bottle-regular.jpg", text: "A spicy all-purpose seasoning with sharp heat and rich umami. Add a little to other sauces, or use it as a hidden flavor in curry.", best: "Best for: everyday cooking, curry, fried food" },
+        { name: "Doro Sauce 5x Spicy", sub: "辛さ5倍どろソース", img: "images/bottle-5x-spicy.jpg", text: "About 5 times the spicy components of regular Doro, with a grainy texture like the company's early sauces. For people who want more heat.", best: "Best for: heat lovers. Try a small amount first." },
+        { name: "Mala Doro Sauce", sub: "麻辣どろソース", img: "images/bottle-mala.jpg", text: "Numbing heat from Sichuan pepper, with a tingling spiciness and umami.", best: "Best for: okonomiyaki, yakisoba, mapo tofu and other Chinese dishes" }
+      ],
+      variantNote: "Product descriptions are based on Oliver Sauce's official product information.",
     },
     ingredients: {
       kicker: "TODO(th): 原材料と安全性",
       title: "TODO(th): Ingredients & safety",
       lead: "TODO(th): Fruits, vegetables, spices and vinegar are aged together. Main ingredients:",
       items: [
-        { name: "TODO(th): Tomato", note: "TODO(th): Vegetable" },
-        { name: "TODO(th): Onion", note: "TODO(th): Vegetable" },
-        { name: "TODO(th): Apple", note: "TODO(th): Fruit" },
-        { name: "TODO(th): Spices", note: "TODO(th): Heat & aroma" },
-        { name: "TODO(th): Vinegar", note: "TODO(th): Tang" }
+        { name: "Tomato", note: "Vegetable" },
+        { name: "Onion", note: "Vegetable" },
+        { name: "Apple", note: "Fruit" },
+        { name: "Spices", note: "Heat & aroma" },
+        { name: "Vinegar", note: "Tang" },
+        { name: "Sugar & salt", note: "Taste" }
       ],
-      fullListNote: "TODO(th): Full ingredient list: to be confirmed with Oliver Sauce.",
-      allergenTitle: "TODO(th): Allergens & dietary info",
+      fullListNote: "Full list (Doro Sauce 360 g, as shown by a retailer): vegetables and fruits (tomato, onion, apple, others), sugar, brewed vinegar, salt, protein hydrolysate, spices, yeast extract, thickener (modified starch, tamarind), caramel color, seasoning (amino acids). Salt: 7.1 g per 100 g, so a little goes a long way.",
+      allergenTitle: "Allergens & dietary info",
       allergens: [
-        { name: "TODO(th): Wheat" },
-        { name: "TODO(th): Soy" },
-        { name: "TODO(th): Apple" },
-        { name: "TODO(th): Halal?" },
-        { name: "TODO(th): Vegetarian?" }
+        { name: "Wheat", status: "Contains" },
+        { name: "Soy", status: "Contains" },
+        { name: "Apple", status: "Contains" },
+        { name: "Halal", status: "Not confirmed – ask Oliver Sauce" },
+        { name: "Vegetarian", status: "Not confirmed – ask Oliver Sauce" }
       ],
       tbc: "TODO(th): To be confirmed with Oliver Sauce",
       labelNote: "TODO(th): Always check the package label.",
@@ -658,16 +711,22 @@ window.DORO_CONTENT = {
         { name: "TODO(th): BBQ / yakiniku", tip: "TODO(th): Use as a dip" },
         { name: "TODO(th): Grilled meat", tip: "TODO(th): A finishing sauce" }
       ],
+      curryImg: "images/doro-on-curry.jpg",
+      curryAlt: "Doro Sauce poured over Japanese curry rice",
+      curryCaption: "Official tip: one spoonful as a hidden flavor in curry.",
       worldTitle: "TODO(th): Dishes from around the world",
       photoWord: "TODO(th): Photo:",
       world: [
-        { name: "TODO(th): Burger", tip: "TODO(th): Mix into the patty or spread on the bun." },
-        { name: "TODO(th): Steak", tip: "TODO(th): A few drops just before eating." },
-        { name: "TODO(th): Hot dog", tip: "TODO(th): Instead of, or together with, mustard." },
-        { name: "TODO(th): Tacos", tip: "TODO(th): A dash on the meat filling." },
-        { name: "TODO(th): Grilled vegetables", tip: "TODO(th): Brush on in the last minute." },
-        { name: "TODO(th): Fried rice", tip: "TODO(th): A little at the end for deeper flavor." }
+        { name: "Okonomiyaki", country: "Japan", img: "images/dish-okonomiyaki.jpg", tip: "The classic: brush on with mayo." },
+        { name: "Moo tod (fried pork)", country: "Thailand", img: "images/dish-thai-fried-pork.jpg", tip: "Use as a dip instead of chili sauce." },
+        { name: "Korean fried chicken", country: "South Korea", img: "images/dish-korean-fried-chicken.jpg", tip: "Mix Doro with honey for a sweet-spicy glaze." },
+        { name: "BBQ ribs", country: "USA", img: "images/dish-bbq-ribs.jpg", tip: "Brush on in the last minutes of grilling." },
+        { name: "Tacos al pastor", country: "Mexico", img: "images/dish-tacos-al-pastor.jpg", tip: "A dash on the meat filling." },
+        { name: "Fish & chips", country: "UK", img: "images/dish-fish-and-chips.jpg", tip: "Like malt vinegar, but thicker and spicier." },
+        { name: "Patatas bravas", country: "Spain", img: "images/dish-patatas-bravas.jpg", tip: "Mix with the tomato sauce for extra depth." },
+        { name: "Samosa", country: "India", img: "images/dish-samosa.jpg", tip: "Try it as a dip next to chutney." }
       ],
+      worldNote: "Pairing tips are suggestions from our team (sample content).",
       recipesTitle: "TODO(th): 3-ingredient recipes",
       sampleLabel: "TODO(th): Sample content",
       ingredientsLabel: "TODO(th): Ingredients",
@@ -734,7 +793,7 @@ window.DORO_CONTENT = {
       kicker: "TODO(th): 購入方法",
       title: "TODO(th): Where to buy",
       shopTitle: "TODO(th): Official online shop",
-      shopText: "TODO(th): Buy directly from Oliver Sauce.",
+      shopText: "Buy directly from Oliver Sauce. Single-use 8 g packets (18 per box) are also sold there – good if a bottle is too big to finish.",
       shopBtn: "TODO(th): Open the official shop",
       shippingNote: "TODO(th): Overseas shipping: to be confirmed.",
       finderTitle: "TODO(th): Find a store near you",
@@ -758,7 +817,20 @@ window.DORO_CONTENT = {
     },
     footer: {
       line1: "TODO(th): Doro Sauce prototype · CEP @ Shibaura Institute of Technology × Oliver Sauce",
-      line2: "TODO(th): Student project. Not the official Oliver Sauce website. All photos, videos, reviews and data are placeholders."
+      line2: "Student project. Not the official Oliver Sauce website. Photos come from Oliver Sauce and other websites (see Photo credits) and are used only for this prototype; permission is still to be confirmed. Videos, reviews and store data are placeholders.",
+      creditsTitle: "Photo credits",
+      creditsNote: "Photos belong to their owners. Used only for this non-commercial student prototype.",
+      credits: [
+        { what: "Doro Sauce bottles, factory, aging tanks, spices, production steps, curry photo", by: "Oliver Sauce (oliversauce.com)", url: "https://www.oliversauce.com/products/257/" },
+        { what: "Okonomiyaki", by: "cookandfeel.com", url: "https://cookandfeel.com/okonomiyaki/" },
+        { what: "Thai fried pork", by: "Simply Suwanee / hungryinthailand.com", url: "https://hungryinthailand.com/thai-fried-pork-recipe/" },
+        { what: "Korean fried chicken", by: "purefoodsthailand.com", url: "https://purefoodsthailand.com/content/10716/korean-fried-chicken/" },
+        { what: "BBQ ribs", by: "foodireland.com", url: "https://www.foodireland.com/recipes/sticky-bbq-spare-ribs/" },
+        { what: "Tacos al pastor", by: "itsonly.recipes", url: "https://itsonly.recipes/view/mexican-tacos-al-pastor" },
+        { what: "Fish & chips", by: "Facebook group post (Branston)", url: "https://www.facebook.com/groups/branston/posts/4122489917974270/" },
+        { what: "Patatas bravas", by: "Fed by Sab", url: "https://fedbysab.com/tag/spanish/" },
+        { what: "Samosa", by: "finedininglovers.com", url: "https://www.finedininglovers.com/explore/recipes/vegetable-samosa" }
+      ]
     }
   }
 };
