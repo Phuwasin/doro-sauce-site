@@ -45,8 +45,8 @@ window.DORO_CONTENT = {
       fact2: "Long-aged",
       fact3: "Thick & spicy",
       photo: "Photo: Doro Sauce bottle",
-      img: "images/bottle-regular.jpg",
-      alt: "A bottle of Oliver Doro Sauce"
+      img: "images/bottle-regular.svg",
+      alt: "Illustration of a Doro Sauce bottle"
     },
 
     about: {
@@ -61,7 +61,7 @@ window.DORO_CONTENT = {
         { year: "Today", title: "From Kobe to the world", text: "Loved mainly in the Kansai area. In 2025 single-use 8 g packets were added, and October 6 is \"Doro Sauce Day\"." }
       ],
       photo: "Photo: Oliver Sauce factory in Kobe",
-      img: "images/factory.jpg",
+      img: "",
       alt: "The Oliver Sauce factory building"
     },
 
@@ -79,9 +79,9 @@ window.DORO_CONTENT = {
         { n: "4", title: "The sediment becomes Doro", text: "The top part becomes Worcestershire sauce. The sediment (\"doro\") at the bottom is aged for a long time." },
         { n: "5", title: "Adjust the taste", text: "The flavor is adjusted so every bottle tastes the same." }
       ],
-      processImg: "images/process-5-steps.jpg",
-      processAlt: "Five steps of making Doro Sauce, from ingredients to aging the sediment",
-      processCaption: "How Doro Sauce is made (illustration: Oliver Sauce)",
+      processImg: "images/tank-doro.svg",
+      processAlt: "Inside the aging tank: Worcestershire sauce on top, the thick doro sediment at the bottom",
+      processCaption: "Inside the tank: the sediment at the bottom becomes Doro (illustration made for this prototype)",
       featuresTitle: "Three key features",
       featThick: "Thick texture",
       featThickText: "It clings to food instead of running off.",
@@ -121,9 +121,9 @@ window.DORO_CONTENT = {
       ],
       variantsTitle: "Three kinds",
       variants: [
-        { name: "Doro Sauce (Regular)", sub: "どろソース", img: "images/bottle-regular.jpg", text: "A spicy all-purpose seasoning with sharp heat and rich umami. Add a little to other sauces, or use it as a hidden flavor in curry.", best: "Best for: everyday cooking, curry, fried food" },
-        { name: "Doro Sauce 5x Spicy", sub: "辛さ5倍どろソース", img: "images/bottle-5x-spicy.jpg", text: "About 5 times the spicy components of regular Doro, with a grainy texture like the company's early sauces. For people who want more heat.", best: "Best for: heat lovers. Try a small amount first." },
-        { name: "Mala Doro Sauce", sub: "麻辣どろソース", img: "images/bottle-mala.jpg", text: "Numbing heat from Sichuan pepper, with a tingling spiciness and umami.", best: "Best for: okonomiyaki, yakisoba, mapo tofu and other Chinese dishes" }
+        { name: "Doro Sauce (Regular)", sub: "どろソース", img: "images/bottle-regular.svg", text: "A spicy all-purpose seasoning with sharp heat and rich umami. Add a little to other sauces, or use it as a hidden flavor in curry.", best: "Best for: everyday cooking, curry, fried food" },
+        { name: "Doro Sauce 5x Spicy", sub: "辛さ5倍どろソース", img: "images/bottle-5x-spicy.svg", text: "About 5 times the spicy components of regular Doro, with a grainy texture like the company's early sauces. For people who want more heat.", best: "Best for: heat lovers. Try a small amount first." },
+        { name: "Mala Doro Sauce", sub: "麻辣どろソース", img: "images/bottle-mala.svg", text: "Numbing heat from Sichuan pepper, with a tingling spiciness and umami.", best: "Best for: okonomiyaki, yakisoba, mapo tofu and other Chinese dishes" }
       ],
       variantNote: "Product descriptions are based on Oliver Sauce's official product information.",
     },
@@ -166,20 +166,20 @@ window.DORO_CONTENT = {
         { name: "BBQ / yakiniku", tip: "Use as a dip" },
         { name: "Grilled meat", tip: "A finishing sauce" }
       ],
-      curryImg: "images/doro-on-curry.jpg",
-      curryAlt: "Doro Sauce poured over Japanese curry rice",
+      curryImg: "https://images.unsplash.com/photo-1679279726946-a158b8bcaa23?auto=format&fit=crop&w=800&q=75",
+      curryAlt: "Japanese katsu curry with rice",
       curryCaption: "Official tip: one spoonful as a hidden flavor in curry.",
       worldTitle: "Dishes from around the world",
       photoWord: "Photo:",
       world: [
-        { name: "Okonomiyaki", country: "Japan", img: "images/dish-okonomiyaki.jpg", tip: "The classic: brush on with mayo." },
-        { name: "Moo tod (fried pork)", country: "Thailand", img: "images/dish-thai-fried-pork.jpg", tip: "Use as a dip instead of chili sauce." },
-        { name: "Korean fried chicken", country: "South Korea", img: "images/dish-korean-fried-chicken.jpg", tip: "Mix Doro with honey for a sweet-spicy glaze." },
-        { name: "BBQ ribs", country: "USA", img: "images/dish-bbq-ribs.jpg", tip: "Brush on in the last minutes of grilling." },
-        { name: "Tacos al pastor", country: "Mexico", img: "images/dish-tacos-al-pastor.jpg", tip: "A dash on the meat filling." },
-        { name: "Fish & chips", country: "UK", img: "images/dish-fish-and-chips.jpg", tip: "Like malt vinegar, but thicker and spicier." },
-        { name: "Patatas bravas", country: "Spain", img: "images/dish-patatas-bravas.jpg", tip: "Mix with the tomato sauce for extra depth." },
-        { name: "Samosa", country: "India", img: "images/dish-samosa.jpg", tip: "Try it as a dip next to chutney." }
+        { name: "Okonomiyaki", country: "Japan", img: "https://images.unsplash.com/photo-1648221825803-4e02a95bf062?auto=format&fit=crop&w=800&q=75", tip: "The classic: brush on with mayo." },
+        { name: "Moo ping (grilled pork)", country: "Thailand", img: "https://images.unsplash.com/photo-1641638148267-6b157a285fd3?auto=format&fit=crop&w=800&q=75", tip: "Brush on as a glaze while grilling." },
+        { name: "Korean fried chicken", country: "South Korea", img: "https://images.unsplash.com/photo-1795607799315-22a260f1757a?auto=format&fit=crop&w=800&q=75", tip: "Mix Doro with honey for a sweet-spicy glaze." },
+        { name: "BBQ ribs", country: "USA", img: "https://images.unsplash.com/photo-1679711246825-1f2bd51b16d0?auto=format&fit=crop&w=800&q=75", tip: "Brush on in the last minutes of grilling." },
+        { name: "Tacos al pastor", country: "Mexico", img: "https://images.unsplash.com/photo-1568257450982-f9c3c8967b94?auto=format&fit=crop&w=800&q=75", tip: "A dash on the meat filling." },
+        { name: "Fish & chips", country: "UK", img: "https://images.unsplash.com/photo-1611599538235-128e54f1250f?auto=format&fit=crop&w=800&q=75", tip: "Like malt vinegar, but thicker and spicier." },
+        { name: "Patatas bravas", country: "Spain", img: "https://images.unsplash.com/photo-1565599837634-134bc3aadce8?auto=format&fit=crop&w=800&q=75", tip: "Mix with the tomato sauce for extra depth." },
+        { name: "Samosa", country: "India", img: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=75", tip: "Try it as a dip next to chutney." }
       ],
       worldNote: "Pairing tips are suggestions from our team (sample content).",
       recipesTitle: "3-ingredient recipes",
@@ -276,19 +276,20 @@ window.DORO_CONTENT = {
 
     footer: {
       line1: "Doro Sauce prototype · CEP @ Shibaura Institute of Technology × Oliver Sauce",
-      line2: "Student project. Not the official Oliver Sauce website. Photos come from Oliver Sauce and other websites (see Photo credits) and are used only for this prototype; permission is still to be confirmed. Videos, reviews and store data are placeholders.",
+      line2: "Student project. Not the official Oliver Sauce website. Food photos are free photos from Unsplash; bottle and tank pictures are illustrations made for this prototype. Videos, reviews and store data are placeholders.",
       creditsTitle: "Photo credits",
-      creditsNote: "Photos belong to their owners. Used only for this non-commercial student prototype.",
+      creditsNote: "Food photos are free to use under the Unsplash License.",
       credits: [
-        { what: "Doro Sauce bottles, factory, aging tanks, spices, production steps, curry photo", by: "Oliver Sauce (oliversauce.com)", url: "https://www.oliversauce.com/products/257/" },
-        { what: "Okonomiyaki", by: "cookandfeel.com", url: "https://cookandfeel.com/okonomiyaki/" },
-        { what: "Thai fried pork", by: "Simply Suwanee / hungryinthailand.com", url: "https://hungryinthailand.com/thai-fried-pork-recipe/" },
-        { what: "Korean fried chicken", by: "purefoodsthailand.com", url: "https://purefoodsthailand.com/content/10716/korean-fried-chicken/" },
-        { what: "BBQ ribs", by: "foodireland.com", url: "https://www.foodireland.com/recipes/sticky-bbq-spare-ribs/" },
-        { what: "Tacos al pastor", by: "itsonly.recipes", url: "https://itsonly.recipes/view/mexican-tacos-al-pastor" },
-        { what: "Fish & chips", by: "Facebook group post (Branston)", url: "https://www.facebook.com/groups/branston/posts/4122489917974270/" },
-        { what: "Patatas bravas", by: "Fed by Sab", url: "https://fedbysab.com/tag/spanish/" },
-        { what: "Samosa", by: "finedininglovers.com", url: "https://www.finedininglovers.com/explore/recipes/vegetable-samosa" }
+        { what: "Katsu curry", by: "Photo by Xavier Chng on Unsplash", url: "https://unsplash.com/photos/hEeA50ZHo4o" },
+        { what: "Okonomiyaki", by: "Photo by Roméo A. on Unsplash", url: "https://unsplash.com/photos/LcIqgBlYxGU" },
+        { what: "Moo ping (grilled pork)", by: "Photo by Norbert Braun on Unsplash", url: "https://unsplash.com/photos/q4_znLwtjRE" },
+        { what: "Korean fried chicken", by: "Photo by Haberdoedas on Unsplash", url: "https://unsplash.com/photos/CDlWkiLOLTA" },
+        { what: "BBQ ribs", by: "Photo by Brian Wegman on Unsplash", url: "https://unsplash.com/photos/QtLYiB6P-KM" },
+        { what: "Tacos al pastor", by: "Photo by Sara Adel on Unsplash", url: "https://unsplash.com/photos/6PTBm2t__8g" },
+        { what: "Fish & chips", by: "Photo by Davey Gravy on Unsplash", url: "https://unsplash.com/photos/YpQGo0QTshE" },
+        { what: "Patatas bravas", by: "Photo by Nacho Carretero Molero on Unsplash", url: "https://unsplash.com/photos/vzIgmhbEN9w" },
+        { what: "Samosa", by: "Photo by kabir cheema on Unsplash", url: "https://unsplash.com/photos/8T9AVksyt7s" },
+        { what: "Bottle and tank pictures", by: "Original illustrations made for this prototype", url: "", noUrl: true }
       ]
     }
   },
@@ -319,8 +320,8 @@ window.DORO_CONTENT = {
       fact2: "長期熟成",
       fact3: "濃厚でスパイシー",
       photo: "写真：どろソースのボトル",
-      img: "images/bottle-regular.jpg",
-      alt: "オリバーどろソースのボトル"
+      img: "images/bottle-regular.svg",
+      alt: "どろソースのボトルのイラスト"
     },
 
     about: {
@@ -335,7 +336,7 @@ window.DORO_CONTENT = {
         { year: "現在", title: "神戸から世界へ", text: "関西を中心に愛されています。2025年には1回使い切りの8g小袋も登場。10月6日は「どろソースの日」です。" }
       ],
       photo: "写真：神戸の工場",
-      img: "images/factory.jpg",
+      img: "",
       alt: "オリバーソースの工場"
     },
 
@@ -353,9 +354,9 @@ window.DORO_CONTENT = {
         { n: "4", title: "沈殿物が「どろ」に", text: "上の部分はウスターソースに。底にたまった沈殿物（どろ）を長期熟成させます。" },
         { n: "5", title: "味を整える", text: "味が均一になるように調整します。" }
       ],
-      processImg: "images/process-5-steps.jpg",
-      processAlt: "原料から沈殿物の熟成まで、どろソースができる5つの工程",
-      processCaption: "どろソースのつくり方（図：オリバーソース）",
+      processImg: "images/tank-doro.svg",
+      processAlt: "熟成タンクの中：上がウスターソース、底にたまる濃い沈殿物がどろ",
+      processCaption: "タンクの中：底にたまる沈殿物が「どろ」になります（このプロトタイプ用のイラスト）",
       featuresTitle: "3つの特徴",
       featThick: "とろっと濃厚",
       featThickText: "料理によくからみ、流れ落ちにくい。",
@@ -393,9 +394,9 @@ window.DORO_CONTENT = {
       ],
       variantsTitle: "3つの種類",
       variants: [
-        { name: "どろソース（レギュラー）", sub: "Doro Sauce", img: "images/bottle-regular.jpg", text: "鋭い辛味と濃厚な旨味が特徴の辛口万能調味料。ソースのちょい足しや、カレーの隠し味に。", best: "おすすめ：毎日の料理、カレー、揚げ物" },
-        { name: "辛さ5倍どろソース", sub: "5x Spicy", img: "images/bottle-5x-spicy.jpg", text: "辛み成分がどろソースの約5倍。香辛料にこだわり、創業当時のようなザラザラした食感に仕上げました。", best: "おすすめ：辛いもの好きの方に。まずは少量から。" },
-        { name: "麻辣どろソース", sub: "Mala", img: "images/bottle-mala.jpg", text: "四川山椒を使った、舌がヒリヒリしびれる辛さと旨さが特徴。", best: "おすすめ：お好み焼き、焼きそば、麻婆豆腐などの中華料理" }
+        { name: "どろソース（レギュラー）", sub: "Doro Sauce", img: "images/bottle-regular.svg", text: "鋭い辛味と濃厚な旨味が特徴の辛口万能調味料。ソースのちょい足しや、カレーの隠し味に。", best: "おすすめ：毎日の料理、カレー、揚げ物" },
+        { name: "辛さ5倍どろソース", sub: "5x Spicy", img: "images/bottle-5x-spicy.svg", text: "辛み成分がどろソースの約5倍。香辛料にこだわり、創業当時のようなザラザラした食感に仕上げました。", best: "おすすめ：辛いもの好きの方に。まずは少量から。" },
+        { name: "麻辣どろソース", sub: "Mala", img: "images/bottle-mala.svg", text: "四川山椒を使った、舌がヒリヒリしびれる辛さと旨さが特徴。", best: "おすすめ：お好み焼き、焼きそば、麻婆豆腐などの中華料理" }
       ],
       variantNote: "商品説明はオリバーソースの公式商品情報をもとにしています。",
     },
@@ -438,20 +439,20 @@ window.DORO_CONTENT = {
         { name: "バーベキュー・焼肉", tip: "つけだれに" },
         { name: "肉料理", tip: "仕上げのソースに" }
       ],
-      curryImg: "images/doro-on-curry.jpg",
-      curryAlt: "カレーライスにかけたどろソース",
+      curryImg: "https://images.unsplash.com/photo-1679279726946-a158b8bcaa23?auto=format&fit=crop&w=800&q=75",
+      curryAlt: "日本のカツカレー",
       curryCaption: "公式おすすめ：カレーの隠し味にひとさじ。",
       worldTitle: "世界の料理にも",
       photoWord: "写真：",
       world: [
-        { name: "お好み焼き", country: "日本", img: "images/dish-okonomiyaki.jpg", tip: "定番。マヨネーズと一緒に塗って。" },
-        { name: "ムートート（揚げ豚）", country: "タイ", img: "images/dish-thai-fried-pork.jpg", tip: "チリソースの代わりにつけだれに。" },
-        { name: "ヤンニョムチキン", country: "韓国", img: "images/dish-korean-fried-chicken.jpg", tip: "はちみつと混ぜて甘辛いたれに。" },
-        { name: "BBQリブ", country: "アメリカ", img: "images/dish-bbq-ribs.jpg", tip: "焼き上がりの数分前に塗って。" },
-        { name: "タコス・アル・パストール", country: "メキシコ", img: "images/dish-tacos-al-pastor.jpg", tip: "具の肉に少しかけて。" },
-        { name: "フィッシュ＆チップス", country: "イギリス", img: "images/dish-fish-and-chips.jpg", tip: "モルトビネガーのように。より濃厚でスパイシー。" },
-        { name: "パタタス・ブラバス", country: "スペイン", img: "images/dish-patatas-bravas.jpg", tip: "トマトソースに混ぜてコクをプラス。" },
-        { name: "サモサ", country: "インド", img: "images/dish-samosa.jpg", tip: "チャツネの横にディップとして。" }
+        { name: "お好み焼き", country: "日本", img: "https://images.unsplash.com/photo-1648221825803-4e02a95bf062?auto=format&fit=crop&w=800&q=75", tip: "定番。マヨネーズと一緒に塗って。" },
+        { name: "ムーピン（焼き豚串）", country: "タイ", img: "https://images.unsplash.com/photo-1641638148267-6b157a285fd3?auto=format&fit=crop&w=800&q=75", tip: "焼きながらたれとして塗って。" },
+        { name: "ヤンニョムチキン", country: "韓国", img: "https://images.unsplash.com/photo-1795607799315-22a260f1757a?auto=format&fit=crop&w=800&q=75", tip: "はちみつと混ぜて甘辛いたれに。" },
+        { name: "BBQリブ", country: "アメリカ", img: "https://images.unsplash.com/photo-1679711246825-1f2bd51b16d0?auto=format&fit=crop&w=800&q=75", tip: "焼き上がりの数分前に塗って。" },
+        { name: "タコス・アル・パストール", country: "メキシコ", img: "https://images.unsplash.com/photo-1568257450982-f9c3c8967b94?auto=format&fit=crop&w=800&q=75", tip: "具の肉に少しかけて。" },
+        { name: "フィッシュ＆チップス", country: "イギリス", img: "https://images.unsplash.com/photo-1611599538235-128e54f1250f?auto=format&fit=crop&w=800&q=75", tip: "モルトビネガーのように。より濃厚でスパイシー。" },
+        { name: "パタタス・ブラバス", country: "スペイン", img: "https://images.unsplash.com/photo-1565599837634-134bc3aadce8?auto=format&fit=crop&w=800&q=75", tip: "トマトソースに混ぜてコクをプラス。" },
+        { name: "サモサ", country: "インド", img: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=75", tip: "チャツネの横にディップとして。" }
       ],
       worldNote: "組み合わせのヒントはチームからの提案です（サンプル）。",
       recipesTitle: "3つの材料でできるレシピ",
@@ -548,19 +549,20 @@ window.DORO_CONTENT = {
 
     footer: {
       line1: "どろソース プロトタイプ・芝浦工業大学 CEP × オリバーソース",
-      line2: "学生によるプロジェクトです。オリバーソースの公式サイトではありません。写真はオリバーソースや他のサイトのもので（写真クレジット参照）、このプロトタイプのためだけに使用しています（使用許可は確認中）。動画・レビュー・店舗データは仮のものです。",
+      line2: "学生によるプロジェクトです。オリバーソースの公式サイトではありません。料理の写真はUnsplashのフリー写真、ボトルとタンクの絵はこのプロトタイプ用に作成したイラストです。動画・レビュー・店舗データは仮のものです。",
       creditsTitle: "写真クレジット",
-      creditsNote: "写真の著作権は各所有者に帰属します。非営利の学生プロトタイプのためだけに使用しています。",
+      creditsNote: "料理の写真はUnsplashライセンス（無料・商用可）のものです。",
       credits: [
-        { what: "Doro Sauce bottles, factory, aging tanks, spices, production steps, curry photo", by: "Oliver Sauce (oliversauce.com)", url: "https://www.oliversauce.com/products/257/" },
-        { what: "Okonomiyaki", by: "cookandfeel.com", url: "https://cookandfeel.com/okonomiyaki/" },
-        { what: "Thai fried pork", by: "Simply Suwanee / hungryinthailand.com", url: "https://hungryinthailand.com/thai-fried-pork-recipe/" },
-        { what: "Korean fried chicken", by: "purefoodsthailand.com", url: "https://purefoodsthailand.com/content/10716/korean-fried-chicken/" },
-        { what: "BBQ ribs", by: "foodireland.com", url: "https://www.foodireland.com/recipes/sticky-bbq-spare-ribs/" },
-        { what: "Tacos al pastor", by: "itsonly.recipes", url: "https://itsonly.recipes/view/mexican-tacos-al-pastor" },
-        { what: "Fish & chips", by: "Facebook group post (Branston)", url: "https://www.facebook.com/groups/branston/posts/4122489917974270/" },
-        { what: "Patatas bravas", by: "Fed by Sab", url: "https://fedbysab.com/tag/spanish/" },
-        { what: "Samosa", by: "finedininglovers.com", url: "https://www.finedininglovers.com/explore/recipes/vegetable-samosa" }
+        { what: "カツカレー", by: "Xavier Chng / Unsplash", url: "https://unsplash.com/photos/hEeA50ZHo4o" },
+        { what: "お好み焼き", by: "Roméo A. / Unsplash", url: "https://unsplash.com/photos/LcIqgBlYxGU" },
+        { what: "ムーピン", by: "Norbert Braun / Unsplash", url: "https://unsplash.com/photos/q4_znLwtjRE" },
+        { what: "ヤンニョムチキン", by: "Haberdoedas / Unsplash", url: "https://unsplash.com/photos/CDlWkiLOLTA" },
+        { what: "BBQリブ", by: "Brian Wegman / Unsplash", url: "https://unsplash.com/photos/QtLYiB6P-KM" },
+        { what: "タコス", by: "Sara Adel / Unsplash", url: "https://unsplash.com/photos/6PTBm2t__8g" },
+        { what: "フィッシュ＆チップス", by: "Davey Gravy / Unsplash", url: "https://unsplash.com/photos/YpQGo0QTshE" },
+        { what: "パタタス・ブラバス", by: "Nacho Carretero Molero / Unsplash", url: "https://unsplash.com/photos/vzIgmhbEN9w" },
+        { what: "サモサ", by: "kabir cheema / Unsplash", url: "https://unsplash.com/photos/8T9AVksyt7s" },
+        { what: "ボトルとタンクの絵", by: "このプロトタイプ用に作成したオリジナルイラスト", url: "", noUrl: true }
       ]
     }
   },
@@ -596,8 +598,8 @@ window.DORO_CONTENT = {
       fact2: "TODO(th): Long-aged",
       fact3: "TODO(th): Thick & spicy",
       photo: "Photo: Doro Sauce bottle",
-      img: "images/bottle-regular.jpg",
-      alt: "A bottle of Oliver Doro Sauce"
+      img: "images/bottle-regular.svg",
+      alt: "Illustration of a Doro Sauce bottle"
     },
     about: {
       kicker: "TODO(th): オリバーソースについて",
@@ -611,7 +613,7 @@ window.DORO_CONTENT = {
         { year: "Today", title: "From Kobe to the world", text: "Loved mainly in the Kansai area. In 2025 single-use 8 g packets were added, and October 6 is \"Doro Sauce Day\"." }
       ],
       photo: "Photo: Oliver Sauce factory in Kobe",
-      img: "images/factory.jpg",
+      img: "",
       alt: "The Oliver Sauce factory building"
     },
     what: {
@@ -628,9 +630,9 @@ window.DORO_CONTENT = {
         { n: "4", title: "The sediment becomes Doro", text: "The top part becomes Worcestershire sauce. The sediment (\"doro\") at the bottom is aged for a long time." },
         { n: "5", title: "Adjust the taste", text: "The flavor is adjusted so every bottle tastes the same." }
       ],
-      processImg: "images/process-5-steps.jpg",
-      processAlt: "Five steps of making Doro Sauce, from ingredients to aging the sediment",
-      processCaption: "How Doro Sauce is made (illustration: Oliver Sauce)",
+      processImg: "images/tank-doro.svg",
+      processAlt: "Inside the aging tank: Worcestershire sauce on top, the thick doro sediment at the bottom",
+      processCaption: "Inside the tank: the sediment at the bottom becomes Doro (illustration made for this prototype)",
       featuresTitle: "TODO(th): Three key features",
       featThick: "TODO(th): Thick texture",
       featThickText: "TODO(th): It clings to food instead of running off.",
@@ -668,9 +670,9 @@ window.DORO_CONTENT = {
       ],
       variantsTitle: "Three kinds",
       variants: [
-        { name: "Doro Sauce (Regular)", sub: "どろソース", img: "images/bottle-regular.jpg", text: "A spicy all-purpose seasoning with sharp heat and rich umami. Add a little to other sauces, or use it as a hidden flavor in curry.", best: "Best for: everyday cooking, curry, fried food" },
-        { name: "Doro Sauce 5x Spicy", sub: "辛さ5倍どろソース", img: "images/bottle-5x-spicy.jpg", text: "About 5 times the spicy components of regular Doro, with a grainy texture like the company's early sauces. For people who want more heat.", best: "Best for: heat lovers. Try a small amount first." },
-        { name: "Mala Doro Sauce", sub: "麻辣どろソース", img: "images/bottle-mala.jpg", text: "Numbing heat from Sichuan pepper, with a tingling spiciness and umami.", best: "Best for: okonomiyaki, yakisoba, mapo tofu and other Chinese dishes" }
+        { name: "Doro Sauce (Regular)", sub: "どろソース", img: "images/bottle-regular.svg", text: "A spicy all-purpose seasoning with sharp heat and rich umami. Add a little to other sauces, or use it as a hidden flavor in curry.", best: "Best for: everyday cooking, curry, fried food" },
+        { name: "Doro Sauce 5x Spicy", sub: "辛さ5倍どろソース", img: "images/bottle-5x-spicy.svg", text: "About 5 times the spicy components of regular Doro, with a grainy texture like the company's early sauces. For people who want more heat.", best: "Best for: heat lovers. Try a small amount first." },
+        { name: "Mala Doro Sauce", sub: "麻辣どろソース", img: "images/bottle-mala.svg", text: "Numbing heat from Sichuan pepper, with a tingling spiciness and umami.", best: "Best for: okonomiyaki, yakisoba, mapo tofu and other Chinese dishes" }
       ],
       variantNote: "Product descriptions are based on Oliver Sauce's official product information.",
     },
@@ -711,20 +713,20 @@ window.DORO_CONTENT = {
         { name: "TODO(th): BBQ / yakiniku", tip: "TODO(th): Use as a dip" },
         { name: "TODO(th): Grilled meat", tip: "TODO(th): A finishing sauce" }
       ],
-      curryImg: "images/doro-on-curry.jpg",
-      curryAlt: "Doro Sauce poured over Japanese curry rice",
+      curryImg: "https://images.unsplash.com/photo-1679279726946-a158b8bcaa23?auto=format&fit=crop&w=800&q=75",
+      curryAlt: "Japanese katsu curry with rice",
       curryCaption: "Official tip: one spoonful as a hidden flavor in curry.",
       worldTitle: "TODO(th): Dishes from around the world",
       photoWord: "TODO(th): Photo:",
       world: [
-        { name: "Okonomiyaki", country: "Japan", img: "images/dish-okonomiyaki.jpg", tip: "The classic: brush on with mayo." },
-        { name: "Moo tod (fried pork)", country: "Thailand", img: "images/dish-thai-fried-pork.jpg", tip: "Use as a dip instead of chili sauce." },
-        { name: "Korean fried chicken", country: "South Korea", img: "images/dish-korean-fried-chicken.jpg", tip: "Mix Doro with honey for a sweet-spicy glaze." },
-        { name: "BBQ ribs", country: "USA", img: "images/dish-bbq-ribs.jpg", tip: "Brush on in the last minutes of grilling." },
-        { name: "Tacos al pastor", country: "Mexico", img: "images/dish-tacos-al-pastor.jpg", tip: "A dash on the meat filling." },
-        { name: "Fish & chips", country: "UK", img: "images/dish-fish-and-chips.jpg", tip: "Like malt vinegar, but thicker and spicier." },
-        { name: "Patatas bravas", country: "Spain", img: "images/dish-patatas-bravas.jpg", tip: "Mix with the tomato sauce for extra depth." },
-        { name: "Samosa", country: "India", img: "images/dish-samosa.jpg", tip: "Try it as a dip next to chutney." }
+        { name: "Okonomiyaki", country: "Japan", img: "https://images.unsplash.com/photo-1648221825803-4e02a95bf062?auto=format&fit=crop&w=800&q=75", tip: "The classic: brush on with mayo." },
+        { name: "Moo ping (grilled pork)", country: "Thailand", img: "https://images.unsplash.com/photo-1641638148267-6b157a285fd3?auto=format&fit=crop&w=800&q=75", tip: "Brush on as a glaze while grilling." },
+        { name: "Korean fried chicken", country: "South Korea", img: "https://images.unsplash.com/photo-1795607799315-22a260f1757a?auto=format&fit=crop&w=800&q=75", tip: "Mix Doro with honey for a sweet-spicy glaze." },
+        { name: "BBQ ribs", country: "USA", img: "https://images.unsplash.com/photo-1679711246825-1f2bd51b16d0?auto=format&fit=crop&w=800&q=75", tip: "Brush on in the last minutes of grilling." },
+        { name: "Tacos al pastor", country: "Mexico", img: "https://images.unsplash.com/photo-1568257450982-f9c3c8967b94?auto=format&fit=crop&w=800&q=75", tip: "A dash on the meat filling." },
+        { name: "Fish & chips", country: "UK", img: "https://images.unsplash.com/photo-1611599538235-128e54f1250f?auto=format&fit=crop&w=800&q=75", tip: "Like malt vinegar, but thicker and spicier." },
+        { name: "Patatas bravas", country: "Spain", img: "https://images.unsplash.com/photo-1565599837634-134bc3aadce8?auto=format&fit=crop&w=800&q=75", tip: "Mix with the tomato sauce for extra depth." },
+        { name: "Samosa", country: "India", img: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=75", tip: "Try it as a dip next to chutney." }
       ],
       worldNote: "Pairing tips are suggestions from our team (sample content).",
       recipesTitle: "TODO(th): 3-ingredient recipes",
@@ -817,19 +819,20 @@ window.DORO_CONTENT = {
     },
     footer: {
       line1: "TODO(th): Doro Sauce prototype · CEP @ Shibaura Institute of Technology × Oliver Sauce",
-      line2: "Student project. Not the official Oliver Sauce website. Photos come from Oliver Sauce and other websites (see Photo credits) and are used only for this prototype; permission is still to be confirmed. Videos, reviews and store data are placeholders.",
+      line2: "Student project. Not the official Oliver Sauce website. Food photos are free photos from Unsplash; bottle and tank pictures are illustrations made for this prototype. Videos, reviews and store data are placeholders.",
       creditsTitle: "Photo credits",
-      creditsNote: "Photos belong to their owners. Used only for this non-commercial student prototype.",
+      creditsNote: "Food photos are free to use under the Unsplash License.",
       credits: [
-        { what: "Doro Sauce bottles, factory, aging tanks, spices, production steps, curry photo", by: "Oliver Sauce (oliversauce.com)", url: "https://www.oliversauce.com/products/257/" },
-        { what: "Okonomiyaki", by: "cookandfeel.com", url: "https://cookandfeel.com/okonomiyaki/" },
-        { what: "Thai fried pork", by: "Simply Suwanee / hungryinthailand.com", url: "https://hungryinthailand.com/thai-fried-pork-recipe/" },
-        { what: "Korean fried chicken", by: "purefoodsthailand.com", url: "https://purefoodsthailand.com/content/10716/korean-fried-chicken/" },
-        { what: "BBQ ribs", by: "foodireland.com", url: "https://www.foodireland.com/recipes/sticky-bbq-spare-ribs/" },
-        { what: "Tacos al pastor", by: "itsonly.recipes", url: "https://itsonly.recipes/view/mexican-tacos-al-pastor" },
-        { what: "Fish & chips", by: "Facebook group post (Branston)", url: "https://www.facebook.com/groups/branston/posts/4122489917974270/" },
-        { what: "Patatas bravas", by: "Fed by Sab", url: "https://fedbysab.com/tag/spanish/" },
-        { what: "Samosa", by: "finedininglovers.com", url: "https://www.finedininglovers.com/explore/recipes/vegetable-samosa" }
+        { what: "Katsu curry", by: "Photo by Xavier Chng on Unsplash", url: "https://unsplash.com/photos/hEeA50ZHo4o" },
+        { what: "Okonomiyaki", by: "Photo by Roméo A. on Unsplash", url: "https://unsplash.com/photos/LcIqgBlYxGU" },
+        { what: "Moo ping (grilled pork)", by: "Photo by Norbert Braun on Unsplash", url: "https://unsplash.com/photos/q4_znLwtjRE" },
+        { what: "Korean fried chicken", by: "Photo by Haberdoedas on Unsplash", url: "https://unsplash.com/photos/CDlWkiLOLTA" },
+        { what: "BBQ ribs", by: "Photo by Brian Wegman on Unsplash", url: "https://unsplash.com/photos/QtLYiB6P-KM" },
+        { what: "Tacos al pastor", by: "Photo by Sara Adel on Unsplash", url: "https://unsplash.com/photos/6PTBm2t__8g" },
+        { what: "Fish & chips", by: "Photo by Davey Gravy on Unsplash", url: "https://unsplash.com/photos/YpQGo0QTshE" },
+        { what: "Patatas bravas", by: "Photo by Nacho Carretero Molero on Unsplash", url: "https://unsplash.com/photos/vzIgmhbEN9w" },
+        { what: "Samosa", by: "Photo by kabir cheema on Unsplash", url: "https://unsplash.com/photos/8T9AVksyt7s" },
+        { what: "Bottle and tank pictures", by: "Original illustrations made for this prototype", url: "", noUrl: true }
       ]
     }
   }

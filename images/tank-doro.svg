@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Inside the aging tank: Worcestershire sauce on top, thick doro sediment at the bottom">
+  <rect width="640" height="300" rx="16" fill="#FFFDF8"/>
+  <path d="M190 40 h220 v150 l-70 70 h-80 l-70 -70z" fill="#C9C2B8"/>
+  <path d="M200 52 h200 v134 l-64 62 h-72 l-64 -62z" fill="#8A4A2A"/>
+  <path d="M200 52 h200 v40 h-200z" fill="#A65E36"/>
+  <path d="M232 200 h136 l-32 48 h-72z" fill="#3A1A10"/>
+  <ellipse cx="300" cy="226" rx="78" ry="34" fill="none" stroke="#C8202F" stroke-width="4" stroke-dasharray="8 7"/>
+  <rect x="285" y="260" width="30" height="22" rx="4" fill="#9A9288"/>
+  <g font-family="'Noto Sans JP',sans-serif" font-size="17" font-weight="700" fill="#2B2522">
+    <line x1="410" y1="110" x2="470" y2="110" stroke="#5C3A24" stroke-width="2"/>
+    <text x="478" y="105">Worcestershire</text>
+    <text x="478" y="127" font-weight="400" font-size="15" fill="#5E544D">ウスターソース</text>
+    <line x1="370" y1="226" x2="470" y2="226" stroke="#C8202F" stroke-width="2"/>
+    <text x="478" y="221" fill="#C8202F">Doro (sediment)</text>
+    <text x="478" y="243" font-weight="400" font-size="15" fill="#8E1420">どろ → 長期熟成</text>
+    <text x="40" y="70" font-size="15" font-weight="400" fill="#5E544D">Aging tank</text>
+    <text x="40" y="92" font-size="15" font-weight="400" fill="#5E544D">熟成タンク</text>
+  </g>
+</svg>

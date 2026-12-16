@@ -124,9 +124,6 @@
         </li>
       </sc-for>
     </ol>
-    <div style="flex: 1 1 300px; min-width: 0">
-      <img src="{{t.about.img}}" alt="{{t.about.alt}}" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 12px; background: #FFFFFF; border: 1px solid #E4DACA">
-    </div>
   </div>
 </section>
 
@@ -163,7 +160,7 @@
   </div>
 
   <!-- Process illustration -->
-  <figure style="margin: -16px 0 40px">
+  <figure style="margin: -16px auto 40px; max-width: 620px">
     <img src="{{t.what.processImg}}" alt="{{t.what.processAlt}}" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 12px; background: #FFFFFF">
     <figcaption style="margin-top: 6px; font-size: 14px; color: #5E544D">{{t.what.processCaption}}</figcaption>
   </figure>
@@ -482,7 +479,7 @@
       <p style="margin: 6px 0">{{t.footer.creditsNote}}</p>
       <ul style="margin: 0; padding-left: 18px; line-height: 1.7">
         <sc-for list="{{t.footer.credits}}" as="cr" hint-placeholder-count="9">
-          <li>{{cr.what}}: <a href="{{cr.url}}" target="_blank" rel="noopener" style="color: #8E1420">{{cr.by}}</a></li>
+          <li>{{cr.what}}: <sc-if value="{{cr.url}}"><a href="{{cr.url}}" target="_blank" rel="noopener" style="color: #8E1420">{{cr.by}}</a></sc-if><sc-if value="{{cr.noUrl}}">{{cr.by}}</sc-if></li>
         </sc-for>
       </ul>
     </details>
